@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-27T20:36:05+07:00",
+ "generated_at": "2026-11-28T20:35:32+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 984,
  "channel_total": 4968,
  "era_total": 984,
- "already_in_archive": 790,
+ "already_in_archive": 791,
  "counts": {
   "ambigu": 609,
   "bukan_prabowo": 101,
@@ -13,8 +13,8 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "ambigu": 189,
   "bukan_prabowo": 94,
+  "ambigu": 188,
   "kunjungan": 115,
   "keterangan_pers": 1,
   "pidato": 1
@@ -27,7 +27,7 @@
    "date": "2026-00-00?",
    "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "ZmzHF4MkZcA",
@@ -8878,15 +8878,6 @@
   }
  ],
  "todo": [
-  {
-   "video_id": "SRy1_f5LiWA",
-   "title": "President Prabowo Attends the Peak of the 2026 National Teacher's Day Commemoration, SICC, Novemb...",
-   "position": 0,
-   "date": "2026-00-00?",
-   "date_precise": false,
-   "kind": "ambigu",
-   "status": "pending"
-  },
   {
    "video_id": "Dh6PC8QwEcg",
    "title": "Indonesia on the Stage of the 49th ASEAN Summit and APEC China 2026",
