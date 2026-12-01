@@ -1,15 +1,17 @@
 {
- "generated_at": "2026-11-30T20:36:06+07:00",
+ "generated_at": "2026-12-01T20:36:10+07:00",
  "channel_total": 4968,
  "era_total": 984,
- "worklist_total": 305,
+ "worklist_total": 306,
  "counts": {
   "tanpa_track": 302,
+  "ok_belum_masuk_arsip": 1,
   "panel_kosong": 3
  },
  "by_kind": {
   "ambigu": {
    "tanpa_track": 185,
+   "ok_belum_masuk_arsip": 1,
    "panel_kosong": 3
   },
   "kunjungan": {
@@ -23,13 +25,13 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 0,
+ "perlu_impor": 1,
  "blocked_suspected": false,
  "block_tail": [
   "no_indonesian_track",
   "no_indonesian_track",
   "no_indonesian_track",
-  "no_indonesian_track",
+  "ok",
   "ok",
   "ok",
   "ok",
@@ -226,6 +228,14 @@
    "kind": "ambigu",
    "date": "2026-10-17",
    "state": "tanpa_track",
+   "detail": ""
+  },
+  {
+   "video_id": "4gbuf0--vy8",
+   "title": "Keterangan Pers Menko Bidang Hilirisasi dan Transisi Energi Bahlil Lahadalia, Jakarta, 14 Okt 2026",
+   "kind": "ambigu",
+   "date": "2026-00-00?",
+   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {

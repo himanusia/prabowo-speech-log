@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-30T20:36:05+07:00",
+ "generated_at": "2026-12-01T20:35:50+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 984,
  "channel_total": 4968,
  "era_total": 984,
  "already_in_archive": 791,
  "counts": {
-  "ambigu": 609,
-  "bukan_prabowo": 101,
+  "ambigu": 610,
+  "bukan_prabowo": 100,
   "kunjungan": 200,
   "pidato": 24,
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "bukan_prabowo": 94,
-  "ambigu": 188,
+  "bukan_prabowo": 93,
+  "ambigu": 189,
   "kunjungan": 115,
   "keterangan_pers": 1,
   "pidato": 1
@@ -526,11 +526,11 @@
   },
   {
    "video_id": "4gbuf0--vy8",
-   "title": "Press Statement by Coordinating Minister for Downstreaming and Energy Transition Bahlil Lahadalia...",
+   "title": "Keterangan Pers Menko Bidang Hilirisasi dan Transisi Energi Bahlil Lahadalia, Jakarta, 14 Okt 2026",
    "position": 56,
-   "date": null,
+   "date": "2026-00-00?",
    "date_precise": false,
-   "kind": "bukan_prabowo",
+   "kind": "ambigu",
    "status": "pending"
   },
   {
@@ -9091,6 +9091,15 @@
    "position": 55,
    "date": "2026-10-17",
    "date_precise": true,
+   "kind": "ambigu",
+   "status": "pending"
+  },
+  {
+   "video_id": "4gbuf0--vy8",
+   "title": "Keterangan Pers Menko Bidang Hilirisasi dan Transisi Energi Bahlil Lahadalia, Jakarta, 14 Okt 2026",
+   "position": 56,
+   "date": "2026-00-00?",
+   "date_precise": false,
    "kind": "ambigu",
    "status": "pending"
   },
