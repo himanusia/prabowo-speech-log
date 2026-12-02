@@ -1,0 +1,96 @@
+{
+ "id": "1goah6Ch9UY",
+ "url": "https://www.youtube.com/watch?v=1goah6Ch9UY",
+ "title": "Presiden Prabowo Hadiri Panen Raya 1.935 Ton Bawang Putih, Lombok Timur, 2 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 13,
+ "raw_snippets": [
+  {
+   "text": "[bersorak]",
+   "start": 12.0,
+   "duration": 7
+  },
+  {
+   "text": "[musik]",
+   "start": 19.0,
+   "duration": 11
+  },
+  {
+   "text": "[musik][bernyanyi]",
+   "start": 30.0,
+   "duration": 2
+  },
+  {
+   "text": "Dengan mengucap bismillahirrahmanirrahim pada siang hari ini, hari Rabu, 2 Desember",
+   "start": 32.0,
+   "duration": 9
+  },
+  {
+   "text": "tahun 2026 dengan rahmat Tuhan Yang Maha Besar, saya Prabowo Subianto,",
+   "start": 41.0,
+   "duration": 7
+  },
+  {
+   "text": "Presiden Republik Indonesia menyatakan panen raya Bawang Putih dimulai.",
+   "start": 48.0,
+   "duration": 19
+  },
+  {
+   "text": "Bangsa Indonesia memiliki kemampuan untuk memenuhi kebutuhan pangannya sendiri. [musik] Berkali-kali saya",
+   "start": 67.0,
+   "duration": 8
+  },
+  {
+   "text": "sampaikan bukan keyakinan saya, tapi adalah fakta sejarah. bahwa landasan",
+   "start": 75.0,
+   "duration": 9
+  },
+  {
+   "text": "bernegara adalah negara itu bisa memberi, bisa menghasilkan, [musik] bisa produksi pangannya sendiri.",
+   "start": 84.0,
+   "duration": 17
+  },
+  {
+   "text": "Ee sebagai perwakilan petani, maka ee kami adalah garda terdepan untuk negeri ini membantu Satgas Pangan, membangku ee",
+   "start": 101.0,
+   "duration": 9
+  },
+  {
+   "text": "ketahanan pangan negara. Eh, terima kasih Bapak Presiden telah hadir. Eh, kebanggaan bagi masyarakat Sembalun, bagi petani Bawang Putih Sembalun,",
+   "start": 110.0,
+   "duration": 7
+  },
+  {
+   "text": "Sentra Bawang Putih e Nasional. Harapan kami Bapak Presiden tetap sehat dan semangat.",
+   "start": 117.0,
+   "duration": 8
+  },
+  {
+   "text": "[musik]",
+   "start": 125.0,
+   "duration": 3
+  }
+ ]
+}

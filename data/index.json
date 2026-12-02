@@ -10643,5 +10643,31 @@
    "pertahanan_dan_keamanan": 8,
    "nasional_dan_identitas": 125
   }
+ },
+ {
+  "id": "2026-12-02-hadiri-panen-raya-1-935-ton-bawang",
+  "date": "2026-12-02",
+  "title": "Presiden Prabowo Hadiri Panen Raya 1.935 Ton Bawang Putih, Lombok Timur, 2 Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "1goah6Ch9UY",
+  "youtube_url": "https://www.youtube.com/watch?v=1goah6Ch9UY",
+  "duration_s": 116,
+  "duration_hms": "1:56",
+  "token_count": 119,
+  "unique_word_count": 86,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 4,
+  "topics": {
+   "pangan": 4,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 0,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 8
+  }
  }
 ]
