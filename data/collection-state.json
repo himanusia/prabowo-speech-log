@@ -1,21 +1,19 @@
 {
- "generated_at": "2026-12-02T20:38:36+07:00",
- "channel_total": 4942,
- "era_total": 986,
+ "generated_at": "2026-12-03T20:37:04+07:00",
+ "channel_total": 4972,
+ "era_total": 988,
  "worklist_total": 307,
  "counts": {
-  "ok_belum_masuk_arsip": 2,
-  "tanpa_track": 302,
+  "tanpa_track": 304,
   "panel_kosong": 3
  },
  "by_kind": {
+  "kunjungan": {
+   "tanpa_track": 117
+  },
   "ambigu": {
-   "ok_belum_masuk_arsip": 2,
    "tanpa_track": 185,
    "panel_kosong": 3
-  },
-  "kunjungan": {
-   "tanpa_track": 115
   },
   "keterangan_pers": {
    "tanpa_track": 1
@@ -25,33 +23,33 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 2,
+ "perlu_impor": 0,
  "blocked_suspected": false,
  "block_tail": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
   "no_indonesian_track",
-  "ok",
-  "ok",
-  "ok",
-  "ok",
-  "ok",
-  "ok",
-  "ok"
+  "no_indonesian_track"
  ],
  "rows": [
   {
-   "video_id": "1goah6Ch9UY",
-   "title": "President Prabowo Attends Grand Harvest of 1,935 Tons of Garlic, East Lombok, December 2, 2026",
-   "kind": "ambigu",
-   "date": "2026-00-00?",
-   "state": "ok_belum_masuk_arsip",
+   "video_id": "GKxWBzeaIeQ",
+   "title": "Hadiri New Asia Forum 2026, PM Kerajaan Bhutan Tshering Tobgay tiba di Bali, 3 Desember 2026",
+   "kind": "kunjungan",
+   "date": "2026-12-03",
+   "state": "tanpa_track",
    "detail": ""
   },
   {
-   "video_id": "1HFuGg4uBHQ",
-   "title": "Press Statement by ICMI Chairman/BRIN Head Arif Satria, Jakarta, December 1, 2026",
-   "kind": "ambigu",
-   "date": "2026-00-00?",
-   "state": "ok_belum_masuk_arsip",
+   "video_id": "SHJ0qd-lHM4",
+   "title": "Hadiri New Asia Forum 2026, Presiden Sierra Leone Julius Maada Bio tiba di Bali, 2 Desember 2026",
+   "kind": "kunjungan",
+   "date": "2026-12-02",
+   "state": "tanpa_track",
    "detail": ""
   },
   {
