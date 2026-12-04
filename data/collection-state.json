@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-03T20:37:04+07:00",
- "channel_total": 4972,
- "era_total": 988,
- "worklist_total": 307,
+ "generated_at": "2026-12-04T21:16:20+07:00",
+ "channel_total": 4973,
+ "era_total": 989,
+ "worklist_total": 308,
  "counts": {
-  "tanpa_track": 304,
+  "tanpa_track": 305,
   "panel_kosong": 3
  },
  "by_kind": {
+  "ambigu": {
+   "tanpa_track": 186,
+   "panel_kosong": 3
+  },
   "kunjungan": {
    "tanpa_track": 117
-  },
-  "ambigu": {
-   "tanpa_track": 185,
-   "panel_kosong": 3
   },
   "keterangan_pers": {
    "tanpa_track": 1
@@ -31,11 +31,19 @@
   "ok",
   "ok",
   "ok",
-  "ok",
+  "no_indonesian_track",
   "no_indonesian_track",
   "no_indonesian_track"
  ],
  "rows": [
+  {
+   "video_id": "l4nAwuK2AZo",
+   "title": "Presiden Prabowo Pimpin Ratas Perkembangan Pengolahan Sampah Menjadi Energi Listrik, 3 Desember 2026",
+   "kind": "ambigu",
+   "date": "2026-12-03",
+   "state": "tanpa_track",
+   "detail": ""
+  },
   {
    "video_id": "GKxWBzeaIeQ",
    "title": "Hadiri New Asia Forum 2026, PM Kerajaan Bhutan Tshering Tobgay tiba di Bali, 3 Desember 2026",
