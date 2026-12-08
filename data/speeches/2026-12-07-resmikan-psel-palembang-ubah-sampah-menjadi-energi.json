@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-07-resmikan-psel-palembang-ubah-sampah-menjadi-energi",
+ "video_id": "97MxfMXFGwY",
+ "date": "2026-12-07",
+ "date_precise": true,
+ "title": "Presiden Prabowo Resmikan PSEL Palembang, Ubah Sampah Menjadi Energi Listrik, Palembang, 7 Des 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=97MxfMXFGwY",
+ "duration_s": 104,
+ "duration_hms": "1:44",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 14,
+ "token_count": 139,
+ "unique_word_count": 87,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "97MxfMXFGwY",
+   "url": "https://www.youtube.com/watch?v=97MxfMXFGwY",
+   "title": "Presiden Prabowo Resmikan PSEL Palembang, Ubah Sampah Menjadi Energi Listrik, Palembang, 7 Des 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 1,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 4
+ },
+ "policy_signals": {
+  "Bencana dan penanganan": {
+   "count": 1
+  }
+ },
+ "transcript": [
+  {
+   "t": 4.0,
+   "d": 20.0,
+   "text": "Kita hari ini menyaksikan suatu cita-cita lama bahwa kita ingin mengatasi masalah sampah yang sudah lama tidak kita selesaikan secara menyeluruh dan secara tuntas."
+  },
+  {
+   "t": 24.0,
+   "d": 29.0,
+   "text": "pembangunan yang begitu pesat terjadi padahal akibat pertumbuhan dan pembangunan tersebut terjadi produksi sampah luar biasa oleh peradaban manusia. Kita hidup, kita konsumsi dan kita memproduksi sampah."
+  },
+  {
+   "t": 53.0,
+   "d": 27.0,
+   "text": "[musik] Alhamdulillah dengan beberapa keputusan yang telah kita ambil, kita lihat antara lain hasilnya hari ini peresmian operasional pabrik pengolahan sampah menjadi energi listrik PS kita resmikan hari ini dan kita berharap 202 kita akan resmikan PSL-PSL lain sampai dengan 2028."
+  },
+  {
+   "t": 80.0,
+   "d": 16.0,
+   "text": "dan seterusnya. Kita berharap dalam 3 tahun masalah sampah di Indonesia akan kita selesaikan. Semoga tahun-tahun akan datang benar-benar kita buktikan masalah sampah akan menjadi aset bagi rakyat."
+  },
+  {
+   "t": 96.0,
+   "d": 3.0,
+   "text": "Bukan jadi bencana."
+  },
+  {
+   "t": 99.0,
+   "d": 9.0,
+   "text": "Kita rubah setiap kota di Indonesia, setiap kampung di Indonesia harus bersih, harus indah, harus enak dihuni, enak dikunjungi."
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

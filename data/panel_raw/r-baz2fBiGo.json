@@ -1,0 +1,96 @@
+{
+ "id": "r-baz2fBiGo",
+ "url": "https://www.youtube.com/watch?v=r-baz2fBiGo",
+ "title": "Presiden Prabowo Resmikan Gedung Pusat Pelayanan Kanker RSUP Dr. Mohammad Hoesin, Palembang, 7/12/26",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 13,
+ "raw_snippets": [
+  {
+   "text": "[musik]",
+   "start": 1.0,
+   "duration": 4
+  },
+  {
+   "text": "Pelayanan kesehatan adalah salah satu ukuran negara [musik] berhasil atau tidak. Dan hari ini",
+   "start": 5.0,
+   "duration": 9
+  },
+  {
+   "text": "saya [musik] mendapat kehormatan untuk meresmikan e",
+   "start": 14.0,
+   "duration": 7
+  },
+  {
+   "text": "pusat pelayanan kanker di Rumah Sakit Dr. Muhammad Hussein di Palembang ini.",
+   "start": 21.0,
+   "duration": 20
+  },
+  {
+   "text": "Ini rumah [musik] sakit dengan pelayanan kanker modern. Kita punya 8 lantai, 204",
+   "start": 41.0,
+   "duration": 7
+  },
+  {
+   "text": "tempat tidur dan ee rumah sakit ini bisa melayani [musik] lima provinsi. Sumatera Selatan, Jambi, Lampung, Bengkulu, dan Bangka Belitung.",
+   "start": 48.0,
+   "duration": 9
+  },
+  {
+   "text": "Juga air ambulance, [musik] ambulans udara saya perbanyak. Kalau kabupaten",
+   "start": 57.0,
+   "duration": 9
+  },
+  {
+   "text": "yang masih ada desa-desa [musik] jauh-jauh terpencil atau di kepulauan itu [musik] harus ada",
+   "start": 66.0,
+   "duration": 8
+  },
+  {
+   "text": "ambulans udara ya. Mudah-mudahan dalam 2 tahun kita akan mencapai seluruh desa [musik] terpencil di seluruh Indonesia.",
+   "start": 74.0,
+   "duration": 11
+  },
+  {
+   "text": "Dengan mengucap bismillahirrahmanirrahim [musik] pada siang hari ini, hari Senin, [musik] 7 Desember 2026.",
+   "start": 85.0,
+   "duration": 11
+  },
+  {
+   "text": "Dengan rahmat Tuhan yang maha besar, saya Prabowo Sudianto, Presiden [musik] Republik Indonesia.",
+   "start": 96.0,
+   "duration": 7
+  },
+  {
+   "text": "Dengan ini saya resmikan gedung pusat pelayanan kanker Rumah Sakit [musik] Muhammad",
+   "start": 103.0,
+   "duration": 7
+  },
+  {
+   "text": "Husein di Kota Palembang, Provinsi Sumatera Selatan.",
+   "start": 110.0,
+   "duration": 3
+  }
+ ]
+}

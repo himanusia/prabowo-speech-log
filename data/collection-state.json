@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-07T20:44:31+07:00",
- "channel_total": 4973,
- "era_total": 989,
- "worklist_total": 308,
+ "generated_at": "2026-12-08T20:36:29+07:00",
+ "channel_total": 4977,
+ "era_total": 993,
+ "worklist_total": 311,
  "counts": {
+  "ok_belum_masuk_arsip": 3,
   "tanpa_track": 305,
   "panel_kosong": 3
  },
  "by_kind": {
   "ambigu": {
+   "ok_belum_masuk_arsip": 3,
    "tanpa_track": 186,
    "panel_kosong": 3
   },
@@ -23,19 +25,35 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 0,
+ "perlu_impor": 3,
  "blocked_suspected": false,
  "block_tail": [
   "ok",
   "ok",
-  "ok",
-  "ok",
-  "ok",
   "no_indonesian_track",
   "no_indonesian_track",
-  "no_indonesian_track"
+  "no_indonesian_track",
+  "ok",
+  "ok",
+  "ok"
  ],
  "rows": [
+  {
+   "video_id": "r-baz2fBiGo",
+   "title": "President Prabowo Inaugurates the Cancer Service Center Building at Dr. Mohammad Hoesin General H...",
+   "kind": "ambigu",
+   "date": null,
+   "state": "ok_belum_masuk_arsip",
+   "detail": ""
+  },
+  {
+   "video_id": "97MxfMXFGwY",
+   "title": "President Prabowo Inaugurates Palembang Waste-to-Energy Plant, Transforming Trash into Electricit...",
+   "kind": "ambigu",
+   "date": null,
+   "state": "ok_belum_masuk_arsip",
+   "detail": ""
+  },
   {
    "video_id": "l4nAwuK2AZo",
    "title": "Presiden Prabowo Pimpin Ratas Perkembangan Pengolahan Sampah Menjadi Energi Listrik, 3 Desember 2026",
@@ -1970,6 +1988,14 @@
    "kind": "ambigu",
    "date": "2025-00-00?",
    "state": "tanpa_track",
+   "detail": ""
+  },
+  {
+   "video_id": "zys9420SOhQ",
+   "title": "Keterangan Pers Wakil Menteri Pertanian Sudaryono, Jakarta, 24 Maret 2025",
+   "kind": "ambigu",
+   "date": "2025-03-24",
+   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {
