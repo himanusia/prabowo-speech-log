@@ -1,28 +1,32 @@
 # Status pengumpulan
 
-Diperbarui: 2026-12-09T20:36:53+07:00
+Diperbarui: 2026-12-10T20:37:47+07:00
 
 ## Ringkasan
 
 | Keadaan | Jumlah |
 |---|---:|
-| panel_kosong | 1 |
-| tanpa_track | 151 |
+| panel_kosong | 3 |
+| tanpa_track | 305 |
 
-**Sisa yang masih bisa ditarik: 1** dari 152 video era presiden.
+**Sisa yang masih bisa ditarik: 3** dari 308 video era presiden.
 
 ## Per jenis
 
 | Jenis | Total | Sudah | Sisa |
 |---|---:|---:|---:|
-| ambigu | 96 | 0 | 96 |
-| kunjungan | 56 | 0 | 56 |
+| ambigu | 189 | 0 | 189 |
+| keterangan_pers | 1 | 0 | 1 |
+| kunjungan | 117 | 0 | 117 |
+| pidato | 1 | 0 | 1 |
 
 ## Yang belum ditarik
 
-### ambigu — 1 video
+### ambigu — 3 video
 
 - `K` 2026-08-03 `oxNjh6fAs0E` Presiden Prabowo Terima Pimpinan MPR RI, Jakarta, 3 Agustus 2026
+- `K` 2025-06-02 `S90lKlT8FSc` Presiden Prabowo Pimpin Ratas Terkait Stimulus Ekonomi, Istana Merdeka, 2 Juni
+- `K` 2025-01-02 `vB-a0Y-RDRo` Presiden Prabowo Terima IHPS I Tahun 2024 dari BPK, Istana Merdeka, 2 Januari 
 
 ## Arti tanda
 
