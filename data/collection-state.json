@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-11T20:36:42+07:00",
- "channel_total": 4978,
- "era_total": 994,
- "worklist_total": 308,
+ "generated_at": "2026-12-12T20:36:29+07:00",
+ "channel_total": 4979,
+ "era_total": 995,
+ "worklist_total": 309,
  "counts": {
-  "tanpa_track": 305,
+  "tanpa_track": 306,
   "panel_kosong": 3
  },
  "by_kind": {
+  "kunjungan": {
+   "tanpa_track": 118
+  },
   "ambigu": {
    "tanpa_track": 186,
    "panel_kosong": 3
-  },
-  "kunjungan": {
-   "tanpa_track": 117
   },
   "keterangan_pers": {
    "tanpa_track": 1
@@ -27,15 +27,23 @@
  "blocked_suspected": false,
  "block_tail": [
   "ok",
-  "ok",
   "no_indonesian_track",
   "no_indonesian_track",
   "no_indonesian_track",
   "ok",
   "ok",
-  "ok"
+  "ok",
+  "no_indonesian_track"
  ],
  "rows": [
+  {
+   "video_id": "_0VYGXPW4dY",
+   "title": "Usai Pimpin SKP, Presiden Prabowo Bertolak ke Miami untuk Hadiri KTT G20, 11 Desember 2026",
+   "kind": "kunjungan",
+   "date": "2026-12-11",
+   "state": "tanpa_track",
+   "detail": ""
+  },
   {
    "video_id": "l4nAwuK2AZo",
    "title": "Presiden Prabowo Pimpin Ratas Perkembangan Pengolahan Sampah Menjadi Energi Listrik, 3 Desember 2026",
