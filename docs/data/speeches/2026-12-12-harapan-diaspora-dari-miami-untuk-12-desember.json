@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-12-harapan-diaspora-dari-miami-untuk-12-desember",
+ "video_id": "xOccfrD_lRI",
+ "date": "2026-12-12",
+ "date_precise": true,
+ "title": "Harapan Diaspora Indonesia dari Miami untuk Presiden Prabowo, 12 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=xOccfrD_lRI",
+ "duration_s": 106,
+ "duration_hms": "1:46",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 10,
+ "token_count": 129,
+ "unique_word_count": 93,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "xOccfrD_lRI",
+   "url": "https://www.youtube.com/watch?v=xOccfrD_lRI",
+   "title": "Harapan Diaspora Indonesia dari Miami untuk Presiden Prabowo, 12 Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 4
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 20.0,
+   "d": 64.0,
+   "text": "[musik] Beda ya kalau ketemu Presiden beda. ee ya e apa ya spesial aja ya e karena bisa ketemu sama orang ee nomor satu di Indonesia dan dia juga beliau juga ee apa namanya ee begitu ramahnya dengan penduduk-penduduk masyarakat Indonesia. tadi sempat ngobrol-ngobrol sebentar."
+  },
+  {
+   "t": 84.0,
+   "d": 22.0,
+   "text": "[musik] Ee semoga lebih memperhatikan mahasiswa-mahasiswa yang di luar Indo ya, di luar Indo. Ee dikasih kesempatanlah nanti kalau pulang ke Indo dibuka lapangan pekerjaan biar kita-kita ini e bisa membangun Indonesia lebih baik."
+  },
+  {
+   "t": 106.0,
+   "d": 20.0,
+   "text": "Yeah, I think the G20 is a great opportunity to meet with multiple other leaders from around the world. I think that um being able to uh talk about you know certain events that are happening and also talk potentially on making potential deals that could help uh uh Indonesia some uh all uh other countries as"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

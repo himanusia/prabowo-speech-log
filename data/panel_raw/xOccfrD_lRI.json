@@ -1,0 +1,81 @@
+{
+ "id": "xOccfrD_lRI",
+ "url": "https://www.youtube.com/watch?v=xOccfrD_lRI",
+ "title": "Harapan Diaspora Indonesia dari Miami untuk Presiden Prabowo, 12 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 10,
+ "raw_snippets": [
+  {
+   "text": "[musik]",
+   "start": 20.0,
+   "duration": 34
+  },
+  {
+   "text": "Beda ya kalau ketemu Presiden beda. ee ya e apa ya spesial aja ya e karena bisa",
+   "start": 54.0,
+   "duration": 8
+  },
+  {
+   "text": "ketemu sama orang ee nomor satu di Indonesia dan dia juga beliau juga ee",
+   "start": 62.0,
+   "duration": 7
+  },
+  {
+   "text": "apa namanya ee begitu ramahnya dengan penduduk-penduduk masyarakat Indonesia. tadi sempat ngobrol-ngobrol sebentar.",
+   "start": 69.0,
+   "duration": 15
+  },
+  {
+   "text": "[musik]",
+   "start": 84.0,
+   "duration": 2
+  },
+  {
+   "text": "Ee semoga lebih memperhatikan mahasiswa-mahasiswa yang di luar Indo ya, di luar Indo. Ee dikasih",
+   "start": 86.0,
+   "duration": 8
+  },
+  {
+   "text": "kesempatanlah nanti kalau pulang ke Indo dibuka lapangan pekerjaan biar kita-kita ini e bisa membangun Indonesia lebih baik.",
+   "start": 94.0,
+   "duration": 12
+  },
+  {
+   "text": "Yeah, I think the G20 is a great opportunity to meet with multiple other leaders from around the world. I think that um being able to uh talk about you",
+   "start": 106.0,
+   "duration": 9
+  },
+  {
+   "text": "know certain events that are happening and also talk potentially on making potential deals that could help",
+   "start": 115.0,
+   "duration": 8
+  },
+  {
+   "text": "uh uh Indonesia some uh all uh other countries as",
+   "start": 123.0,
+   "duration": 3
+  }
+ ]
+}

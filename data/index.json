@@ -10721,5 +10721,31 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 4
   }
+ },
+ {
+  "id": "2026-12-12-harapan-diaspora-dari-miami-untuk-12-desember",
+  "date": "2026-12-12",
+  "title": "Harapan Diaspora Indonesia dari Miami untuk Presiden Prabowo, 12 Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "xOccfrD_lRI",
+  "youtube_url": "https://www.youtube.com/watch?v=xOccfrD_lRI",
+  "duration_s": 106,
+  "duration_hms": "1:46",
+  "token_count": 129,
+  "unique_word_count": 93,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 3,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 0,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 4
+  }
  }
 ]
