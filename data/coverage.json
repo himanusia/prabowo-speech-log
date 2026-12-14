@@ -1,7 +1,7 @@
 {
  "date_first": "2024-10-20",
- "date_last": "2026-12-12",
- "span_days": 783,
+ "date_last": "2026-12-13",
+ "span_days": 784,
  "months": [
   {
    "month": "2024-10",
@@ -161,8 +161,8 @@
   },
   {
    "month": "2026-12",
-   "events": 4,
-   "tokens": 535,
+   "events": 5,
+   "tokens": 730,
    "covered": true
   }
  ],
@@ -178,24 +178,24 @@
    "year": "2025",
    "events": 196,
    "tokens": 151548,
-   "event_share": 45.8
+   "event_share": 45.7
   },
   {
    "year": "2026",
-   "events": 160,
-   "tokens": 219322,
-   "event_share": 37.4
+   "events": 161,
+   "tokens": 219517,
+   "event_share": 37.5
   }
  ],
  "source_tiers": {
   "resmi_setkab": 38,
   "full_media": 36,
-  "official": 281,
+  "official": 282,
   "media": 73
  },
  "fetch_methods": {
   "setkab_rest_api": 38,
-  "transcript_panel": 338,
+  "transcript_panel": 339,
   "auto_caption_en_orig": 12,
   "tidak_ada_caption": 5,
   "caption_api": 30,

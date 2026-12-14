@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-13-amerika-serikat-sepakati-tujuh-kerja-sama-strategis",
+ "video_id": "zTYbuaByRuQ",
+ "date": "2026-12-13",
+ "date_precise": true,
+ "title": "Indonesia–Amerika Serikat Sepakati Tujuh Kerja Sama Strategis Senilai USD3,4 Miliar, 13 Des 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=zTYbuaByRuQ",
+ "duration_s": 197,
+ "duration_hms": "3:17",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 22,
+ "token_count": 195,
+ "unique_word_count": 116,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "zTYbuaByRuQ",
+   "url": "https://www.youtube.com/watch?v=zTYbuaByRuQ",
+   "title": "Indonesia–Amerika Serikat Sepakati Tujuh Kerja Sama Strategis Senilai USD3,4 Miliar, 13 Des 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 1
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 8.0,
+   "d": 20.0,
+   "text": "Thank you very much. Thank you."
+  },
+  {
+   "t": 28.0,
+   "d": 9.0,
+   "text": "Please welcome President of the Republic of Indonesia, President Rabo Subanto."
+  },
+  {
+   "t": 37.0,
+   "d": 46.0,
+   "text": "[applause] Yes, I'm very pleased that in the last year our bilateral trade increasing. Uh I think this uh is more than 300 billion dollars is very significant because in our plan for our downstream uh industrialization plan we need foreign direct investment of 618 billion US."
+  },
+  {
+   "t": 83.0,
+   "d": 57.0,
+   "text": "So basically we have reached more than half the halfway point a plan this 618 billion we plant over 20 years but with these commitments and many of the projects starting in 2027 perhaps this 20 year program I am very concerned can be shortened 10 years or maybe even faster. We find uh in the last 3 4 months we discovered uh more and more uh reserves uh rare earths. I think we found a lot of rare earth and uh nickel, copper, we found a lot more gold"
+  },
+  {
+   "t": 140.0,
+   "d": 7.0,
+   "text": "and um we invite uh private sector to come in."
+  },
+  {
+   "t": 147.0,
+   "d": 27.0,
+   "text": "My own uh conviction we should be at 8 8 to 10%. And I'm convinced we will reach it and uh all the figures point to that. We have a lot of challenges. [applause] Jakarta."
+  },
+  {
+   "t": 174.0,
+   "d": 18.0,
+   "text": "Oh, future."
+  },
+  {
+   "t": 192.0,
+   "d": 10.0,
+   "text": "Oh yeah, [laughter] Mr. President."
+  },
+  {
+   "t": 202.0,
+   "d": 3.0,
+   "text": "Very well. You're right. History's got to get"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

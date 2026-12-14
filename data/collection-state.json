@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T20:35:51+07:00",
- "channel_total": 4981,
- "era_total": 997,
+ "generated_at": "2026-12-14T20:39:09+07:00",
+ "channel_total": 4982,
+ "era_total": 998,
  "worklist_total": 311,
  "counts": {
   "ok_belum_masuk_arsip": 1,
@@ -29,20 +29,20 @@
  "blocked_suspected": false,
  "block_tail": [
   "no_indonesian_track",
-  "no_indonesian_track",
   "ok",
   "ok",
   "ok",
   "no_indonesian_track",
   "ok",
-  "no_indonesian_track"
+  "no_indonesian_track",
+  "ok"
  ],
  "rows": [
   {
-   "video_id": "xOccfrD_lRI",
-   "title": "Hopes of the Indonesian Diaspora from Miami for President Prabowo, December 12, 2026",
+   "video_id": "zTYbuaByRuQ",
+   "title": "Indonesia and the United States Agree on Seven Strategic Partnerships Worth USD 3.4 Billion, Dec ...",
    "kind": "ambigu",
-   "date": "2026-00-00?",
+   "date": null,
    "state": "ok_belum_masuk_arsip",
    "detail": ""
   },

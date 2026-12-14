@@ -1,11 +1,11 @@
 {
- "event_count": 398,
- "token_count": 409289,
- "upload_count": 466,
+ "event_count": 399,
+ "token_count": 409484,
+ "upload_count": 467,
  "date_first": "2024-11-12",
- "date_last": "2026-12-12",
+ "date_last": "2026-12-13",
  "length": {
-  "median": 342,
+  "median": 340,
   "longest": 9836,
   "longest_title": "Arahan Presiden RI dari Banda Aceh Terkait Penanganan & Pemulihan Bencana Aceh, Sumut, dan Sumbar",
   "shortest": 26,
@@ -14,9 +14,9 @@
  "topics": [
   {
    "topic": "nasional_dan_identitas",
-   "count": 12299,
-   "per_1000": 30.05,
-   "speeches": 362,
+   "count": 12300,
+   "per_1000": 30.04,
+   "speeches": 363,
    "share": 91.0
   },
   {
@@ -24,42 +24,42 @@
    "count": 2390,
    "per_1000": 5.84,
    "speeches": 208,
-   "share": 52.3
+   "share": 52.1
   },
   {
    "topic": "ekonomi",
    "count": 2354,
    "per_1000": 5.75,
    "speeches": 219,
-   "share": 55.0
+   "share": 54.9
   },
   {
    "topic": "pendidikan",
    "count": 2229,
-   "per_1000": 5.45,
+   "per_1000": 5.44,
    "speeches": 176,
-   "share": 44.2
+   "share": 44.1
   },
   {
    "topic": "tata_kelola",
    "count": 1580,
    "per_1000": 3.86,
    "speeches": 207,
-   "share": 52.0
+   "share": 51.9
   },
   {
    "topic": "pangan",
    "count": 1577,
    "per_1000": 3.85,
    "speeches": 141,
-   "share": 35.4
+   "share": 35.3
   },
   {
    "topic": "pertahanan_dan_keamanan",
    "count": 1232,
    "per_1000": 3.01,
    "speeches": 167,
-   "share": 42.0
+   "share": 41.9
   }
  ],
  "programs": [
@@ -189,7 +189,7 @@
    "label": "Korupsi dan kebocoran",
    "full": "kosakata negatif yang paling dominan, jauh di atas hinaan pribadi",
    "events": 93,
-   "share": 23.4,
+   "share": 23.3,
    "mentions": 401,
    "per_event": 4.3,
    "first": "2024-10-20",
@@ -220,44 +220,44 @@
   {
    "label": "kita",
    "count": 14929,
-   "per_1000": 36.48,
+   "per_1000": 36.46,
    "speeches": 362,
-   "share": 91.0
+   "share": 90.7
   },
   {
    "label": "saya",
    "count": 10168,
-   "per_1000": 24.84,
+   "per_1000": 24.83,
    "speeches": 360,
-   "share": 90.5
+   "share": 90.2
   },
   {
    "label": "saudara",
    "count": 4161,
-   "per_1000": 10.17,
+   "per_1000": 10.16,
    "speeches": 186,
-   "share": 46.7
+   "share": 46.6
   },
   {
    "label": "rakyat",
    "count": 2301,
    "per_1000": 5.62,
    "speeches": 210,
-   "share": 52.8
+   "share": 52.6
   },
   {
    "label": "kami",
    "count": 1473,
    "per_1000": 3.6,
    "speeches": 205,
-   "share": 51.5
+   "share": 51.4
   },
   {
    "label": "mereka",
    "count": 1473,
    "per_1000": 3.6,
    "speeches": 179,
-   "share": 45.0
+   "share": 44.9
   },
   {
    "label": "kalian",
@@ -287,19 +287,19 @@
   },
   {
    "year": "2026",
-   "speeches": 155,
-   "tokens": 210377,
-   "kita_per_1000": 37.89,
-   "saya_per_1000": 25.88,
+   "speeches": 156,
+   "tokens": 210572,
+   "kita_per_1000": 37.86,
+   "saya_per_1000": 25.85,
    "ratio": 1.46
   }
  ],
  "top_words": [
   {
    "word": "indonesia",
-   "count": 4152,
+   "count": 4153,
    "per_1000": 10.14,
-   "speeches": 316,
+   "speeches": 317,
    "share": 79.4
   },
   {
@@ -307,210 +307,210 @@
    "count": 2378,
    "per_1000": 5.81,
    "speeches": 217,
-   "share": 54.5
+   "share": 54.4
   },
   {
    "word": "rakyat",
    "count": 2285,
    "per_1000": 5.58,
    "speeches": 209,
-   "share": 52.5
+   "share": 52.4
   },
   {
    "word": "bangsa",
    "count": 2027,
    "per_1000": 4.95,
    "speeches": 202,
-   "share": 50.8
+   "share": 50.6
   },
   {
    "word": "presiden",
    "count": 1919,
    "per_1000": 4.69,
    "speeches": 306,
-   "share": 76.9
+   "share": 76.7
   },
   {
    "word": "negara",
    "count": 1901,
    "per_1000": 4.64,
    "speeches": 237,
-   "share": 59.5
+   "share": 59.4
   },
   {
    "word": "tahun",
    "count": 1832,
-   "per_1000": 4.48,
+   "per_1000": 4.47,
    "speeches": 227,
-   "share": 57.0
+   "share": 56.9
   },
   {
    "word": "musik",
    "count": 1488,
-   "per_1000": 3.64,
+   "per_1000": 3.63,
    "speeches": 184,
-   "share": 46.2
+   "share": 46.1
   },
   {
    "word": "menteri",
    "count": 1436,
    "per_1000": 3.51,
    "speeches": 174,
-   "share": 43.7
+   "share": 43.6
   },
   {
    "word": "tangan",
    "count": 1326,
    "per_1000": 3.24,
    "speeches": 152,
-   "share": 38.2
+   "share": 38.1
   },
   {
    "word": "enggak",
    "count": 1311,
    "per_1000": 3.2,
    "speeches": 165,
-   "share": 41.5
+   "share": 41.4
   },
   {
    "word": "bapak",
    "count": 1232,
    "per_1000": 3.01,
    "speeches": 228,
-   "share": 57.3
+   "share": 57.1
   },
   {
    "word": "tepuk",
    "count": 1230,
-   "per_1000": 3.01,
+   "per_1000": 3.0,
    "speeches": 128,
-   "share": 32.2
+   "share": 32.1
   },
   {
    "word": "ketua",
    "count": 941,
    "per_1000": 2.3,
    "speeches": 117,
-   "share": 29.4
+   "share": 29.3
   },
   {
    "word": "seluruh",
    "count": 940,
    "per_1000": 2.3,
    "speeches": 197,
-   "share": 49.5
+   "share": 49.4
   },
   {
    "word": "satu",
    "count": 930,
    "per_1000": 2.27,
    "speeches": 205,
-   "share": 51.5
+   "share": 51.4
   },
   {
    "word": "republik",
    "count": 926,
    "per_1000": 2.26,
    "speeches": 192,
-   "share": 48.2
+   "share": 48.1
   },
   {
    "word": "mungkin",
    "count": 924,
    "per_1000": 2.26,
    "speeches": 206,
-   "share": 51.8
+   "share": 51.6
   },
   {
    "word": "punya",
    "count": 821,
-   "per_1000": 2.01,
+   "per_1000": 2.0,
    "speeches": 167,
-   "share": 42.0
+   "share": 41.9
   },
   {
    "word": "orang",
    "count": 811,
    "per_1000": 1.98,
    "speeches": 155,
-   "share": 38.9
+   "share": 38.8
   },
   {
    "word": "nanti",
    "count": 794,
    "per_1000": 1.94,
    "speeches": 170,
-   "share": 42.7
+   "share": 42.6
   },
   {
    "word": "hadir",
    "count": 788,
-   "per_1000": 1.93,
+   "per_1000": 1.92,
    "speeches": 167,
-   "share": 42.0
+   "share": 41.9
   },
   {
    "word": "masih",
    "count": 761,
    "per_1000": 1.86,
    "speeches": 183,
-   "share": 46.0
+   "share": 45.9
   },
   {
    "word": "ingin",
    "count": 749,
    "per_1000": 1.83,
    "speeches": 200,
-   "share": 50.3
+   "share": 50.1
   },
   {
    "word": "pemerintah",
    "count": 733,
    "per_1000": 1.79,
    "speeches": 177,
-   "share": 44.5
+   "share": 44.4
   },
   {
    "word": "ekonomi",
    "count": 716,
    "per_1000": 1.75,
    "speeches": 144,
-   "share": 36.2
+   "share": 36.1
   },
   {
    "word": "dunia",
    "count": 685,
    "per_1000": 1.67,
    "speeches": 173,
-   "share": 43.5
+   "share": 43.4
   },
   {
    "word": "luar",
    "count": 669,
    "per_1000": 1.63,
    "speeches": 184,
-   "share": 46.2
+   "share": 46.1
   },
   {
    "word": "wakil",
    "count": 660,
    "per_1000": 1.61,
    "speeches": 123,
-   "share": 30.9
+   "share": 30.8
   },
   {
    "word": "kira",
    "count": 652,
    "per_1000": 1.59,
    "speeches": 188,
-   "share": 47.2
+   "share": 47.1
   },
   {
    "word": "boleh",
    "count": 644,
    "per_1000": 1.57,
    "speeches": 133,
-   "share": 33.4
+   "share": 33.3
   },
   {
    "word": "sekolah",
@@ -524,84 +524,84 @@
    "count": 633,
    "per_1000": 1.55,
    "speeches": 146,
-   "share": 36.7
+   "share": 36.6
   },
   {
    "word": "terus",
    "count": 615,
    "per_1000": 1.5,
    "speeches": 203,
-   "share": 51.0
+   "share": 50.9
   },
   {
    "word": "selalu",
    "count": 591,
    "per_1000": 1.44,
    "speeches": 170,
-   "share": 42.7
+   "share": 42.6
   },
   {
    "word": "kepala",
    "count": 569,
    "per_1000": 1.39,
    "speeches": 133,
-   "share": 33.4
+   "share": 33.3
   },
   {
    "word": "kerja",
    "count": 569,
    "per_1000": 1.39,
    "speeches": 161,
-   "share": 40.5
+   "share": 40.4
   },
   {
    "word": "lain",
    "count": 565,
    "per_1000": 1.38,
    "speeches": 169,
-   "share": 42.5
+   "share": 42.4
   },
   {
    "word": "mana",
    "count": 559,
    "per_1000": 1.37,
    "speeches": 162,
-   "share": 40.7
+   "share": 40.6
   },
   {
    "word": "sini",
    "count": 551,
    "per_1000": 1.35,
    "speeches": 198,
-   "share": 49.7
+   "share": 49.6
   },
   {
    "word": "kemudian",
    "count": 545,
    "per_1000": 1.33,
    "speeches": 133,
-   "share": 33.4
+   "share": 33.3
   },
   {
    "word": "nasional",
    "count": 538,
    "per_1000": 1.31,
    "speeches": 138,
-   "share": 34.7
+   "share": 34.6
   },
   {
    "word": "prabowo",
    "count": 534,
    "per_1000": 1.3,
    "speeches": 187,
-   "share": 47.0
+   "share": 46.9
   },
   {
    "word": "jangan",
    "count": 530,
    "per_1000": 1.29,
    "speeches": 128,
-   "share": 32.2
+   "share": 32.1
   },
   {
    "word": "juta",
@@ -622,28 +622,28 @@
    "count": 518,
    "per_1000": 1.27,
    "speeches": 151,
-   "share": 37.9
+   "share": 37.8
   },
   {
    "word": "baru",
    "count": 518,
    "per_1000": 1.27,
    "speeches": 182,
-   "share": 45.7
+   "share": 45.6
   },
   {
    "word": "bukan",
    "count": 504,
    "per_1000": 1.23,
    "speeches": 143,
-   "share": 35.9
+   "share": 35.8
   },
   {
    "word": "pertama",
    "count": 503,
    "per_1000": 1.23,
    "speeches": 177,
-   "share": 44.5
+   "share": 44.4
   },
   {
    "word": "benar",
@@ -657,21 +657,21 @@
    "count": 497,
    "per_1000": 1.21,
    "speeches": 145,
-   "share": 36.4
+   "share": 36.3
   },
   {
    "word": "berapa",
    "count": 484,
    "per_1000": 1.18,
    "speeches": 148,
-   "share": 37.2
+   "share": 37.1
   },
   {
    "word": "suatu",
    "count": 482,
    "per_1000": 1.18,
    "speeches": 161,
-   "share": 40.5
+   "share": 40.4
   },
   {
    "word": "beliau",
@@ -685,14 +685,14 @@
    "count": 478,
    "per_1000": 1.17,
    "speeches": 193,
-   "share": 48.5
+   "share": 48.4
   },
   {
    "word": "sendiri",
    "count": 472,
    "per_1000": 1.15,
    "speeches": 139,
-   "share": 34.9
+   "share": 34.8
   },
   {
    "word": "umum",
@@ -706,77 +706,77 @@
    "count": 460,
    "per_1000": 1.12,
    "speeches": 126,
-   "share": 31.7
+   "share": 31.6
   },
   {
    "word": "salam",
    "count": 450,
    "per_1000": 1.1,
    "speeches": 157,
-   "share": 39.4
+   "share": 39.3
   },
   {
    "word": "paling",
    "count": 448,
    "per_1000": 1.09,
    "speeches": 133,
-   "share": 33.4
+   "share": 33.3
   },
   {
    "word": "memang",
    "count": 447,
    "per_1000": 1.09,
    "speeches": 146,
-   "share": 36.7
+   "share": 36.6
   },
   {
    "word": "lihat",
    "count": 446,
    "per_1000": 1.09,
    "speeches": 131,
-   "share": 32.9
+   "share": 32.8
   },
   {
    "word": "kali",
    "count": 440,
-   "per_1000": 1.08,
+   "per_1000": 1.07,
    "speeches": 146,
-   "share": 36.7
+   "share": 36.6
   },
   {
    "word": "sekali",
    "count": 434,
    "per_1000": 1.06,
    "speeches": 177,
-   "share": 44.5
+   "share": 44.4
   },
   {
    "word": "salah",
    "count": 434,
    "per_1000": 1.06,
    "speeches": 142,
-   "share": 35.7
+   "share": 35.6
   },
   {
    "word": "negeri",
    "count": 421,
    "per_1000": 1.03,
    "speeches": 131,
-   "share": 32.9
+   "share": 32.8
   },
   {
    "word": "penting",
    "count": 420,
    "per_1000": 1.03,
    "speeches": 161,
-   "share": 40.5
+   "share": 40.4
   },
   {
    "word": "memberi",
    "count": 418,
    "per_1000": 1.02,
    "speeches": 139,
-   "share": 34.9
+   "share": 34.8
   },
   {
    "word": "pendidikan",
@@ -790,21 +790,21 @@
    "count": 417,
    "per_1000": 1.02,
    "speeches": 56,
-   "share": 14.1
+   "share": 14.0
   },
   {
    "word": "makan",
    "count": 412,
    "per_1000": 1.01,
    "speeches": 103,
-   "share": 25.9
+   "share": 25.8
   },
   {
    "word": "masalah",
    "count": 406,
    "per_1000": 0.99,
    "speeches": 123,
-   "share": 30.9
+   "share": 30.8
   },
   {
    "word": "pangan",
@@ -823,30 +823,30 @@
   {
    "word": "datang",
    "count": 391,
-   "per_1000": 0.96,
+   "per_1000": 0.95,
    "speeches": 165,
-   "share": 41.5
+   "share": 41.4
   },
   {
    "word": "anak-anak",
    "count": 389,
    "per_1000": 0.95,
    "speeches": 111,
-   "share": 27.9
+   "share": 27.8
   },
   {
    "word": "siap",
    "count": 387,
    "per_1000": 0.95,
    "speeches": 113,
-   "share": 28.4
+   "share": 28.3
   },
   {
    "word": "belum",
    "count": 386,
    "per_1000": 0.94,
    "speeches": 123,
-   "share": 30.9
+   "share": 30.8
   },
   {
    "word": "pemimpin",
@@ -860,35 +860,35 @@
    "count": 380,
    "per_1000": 0.93,
    "speeches": 150,
-   "share": 37.7
+   "share": 37.6
   },
   {
    "word": "cukup",
    "count": 371,
    "per_1000": 0.91,
    "speeches": 132,
-   "share": 33.2
+   "share": 33.1
   },
   {
    "word": "warahmatullahi",
    "count": 368,
    "per_1000": 0.9,
    "speeches": 174,
-   "share": 43.7
+   "share": 43.6
   },
   {
    "word": "desa",
    "count": 368,
    "per_1000": 0.9,
    "speeches": 72,
-   "share": 18.1
+   "share": 18.0
   },
   {
    "word": "bulan",
    "count": 368,
    "per_1000": 0.9,
    "speeches": 109,
-   "share": 27.4
+   "share": 27.3
   },
   {
    "word": "daerah",
@@ -902,77 +902,77 @@
    "count": 367,
    "per_1000": 0.9,
    "speeches": 173,
-   "share": 43.5
+   "share": 43.4
   },
   {
    "word": "program",
-   "count": 364,
+   "count": 365,
    "per_1000": 0.89,
-   "speeches": 83,
-   "share": 20.9
+   "speeches": 84,
+   "share": 21.1
   },
   {
    "word": "triliun",
    "count": 362,
    "per_1000": 0.88,
    "speeches": 64,
-   "share": 16.1
+   "share": 16.0
   },
   {
    "word": "kuat",
    "count": 360,
    "per_1000": 0.88,
    "speeches": 124,
-   "share": 31.2
+   "share": 31.1
   },
   {
    "word": "bersama",
    "count": 359,
    "per_1000": 0.88,
    "speeches": 132,
-   "share": 33.2
+   "share": 33.1
   },
   {
    "word": "tiap",
    "count": 351,
    "per_1000": 0.86,
    "speeches": 81,
-   "share": 20.4
+   "share": 20.3
   },
   {
    "word": "perlu",
    "count": 350,
-   "per_1000": 0.86,
+   "per_1000": 0.85,
    "speeches": 117,
-   "share": 29.4
+   "share": 29.3
   },
   {
    "word": "guru",
    "count": 350,
-   "per_1000": 0.86,
+   "per_1000": 0.85,
    "speeches": 56,
-   "share": 14.1
+   "share": 14.0
   },
   {
    "word": "beberapa",
    "count": 349,
    "per_1000": 0.85,
    "speeches": 138,
-   "share": 34.7
+   "share": 34.6
   },
   {
    "word": "badan",
    "count": 347,
    "per_1000": 0.85,
    "speeches": 105,
-   "share": 26.4
+   "share": 26.3
   },
   {
    "word": "biasa",
    "count": 346,
-   "per_1000": 0.85,
+   "per_1000": 0.84,
    "speeches": 129,
-   "share": 32.4
+   "share": 32.3
   },
   {
    "word": "hidup",
@@ -986,14 +986,14 @@
    "count": 335,
    "per_1000": 0.82,
    "speeches": 128,
-   "share": 32.2
+   "share": 32.1
   },
   {
    "word": "terlalu",
    "count": 333,
    "per_1000": 0.81,
    "speeches": 93,
-   "share": 23.4
+   "share": 23.3
   },
   {
    "word": "tahu",
@@ -1007,21 +1007,21 @@
    "count": 324,
    "per_1000": 0.79,
    "speeches": 93,
-   "share": 23.4
+   "share": 23.3
   },
   {
    "word": "sehingga",
    "count": 324,
    "per_1000": 0.79,
    "speeches": 134,
-   "share": 33.7
+   "share": 33.6
   },
   {
    "word": "sejahtera",
    "count": 319,
    "per_1000": 0.78,
    "speeches": 140,
-   "share": 35.2
+   "share": 35.1
   },
   {
    "word": "keras",
@@ -1035,7 +1035,7 @@
    "count": 319,
    "per_1000": 0.78,
    "speeches": 109,
-   "share": 27.4
+   "share": 27.3
   },
   {
    "word": "rumah",
@@ -1070,28 +1070,28 @@
    "count": 303,
    "per_1000": 0.74,
    "speeches": 121,
-   "share": 30.4
+   "share": 30.3
   },
   {
    "word": "melihat",
    "count": 300,
    "per_1000": 0.73,
    "speeches": 111,
-   "share": 27.9
+   "share": 27.8
   },
   {
    "word": "saja",
    "count": 299,
    "per_1000": 0.73,
    "speeches": 121,
-   "share": 30.4
+   "share": 30.3
   },
   {
    "word": "anak",
    "count": 299,
    "per_1000": 0.73,
    "speeches": 111,
-   "share": 27.9
+   "share": 27.8
   },
   {
    "word": "setiap",
@@ -1112,35 +1112,35 @@
    "count": 295,
    "per_1000": 0.72,
    "speeches": 111,
-   "share": 27.9
+   "share": 27.8
   },
   {
    "word": "sampaikan",
    "count": 294,
    "per_1000": 0.72,
    "speeches": 127,
-   "share": 31.9
+   "share": 31.8
   },
   {
    "word": "maha",
    "count": 291,
    "per_1000": 0.71,
    "speeches": 113,
-   "share": 28.4
+   "share": 28.3
   },
   {
    "word": "tentunya",
    "count": 290,
    "per_1000": 0.71,
    "speeches": 134,
-   "share": 33.7
+   "share": 33.6
   },
   {
    "word": "masyarakat",
    "count": 289,
    "per_1000": 0.71,
    "speeches": 121,
-   "share": 30.4
+   "share": 30.3
   },
   {
    "word": "gubernur",
@@ -1154,21 +1154,21 @@
    "count": 286,
    "per_1000": 0.7,
    "speeches": 136,
-   "share": 34.2
+   "share": 34.1
   },
   {
    "word": "kesehatan",
    "count": 285,
    "per_1000": 0.7,
    "speeches": 122,
-   "share": 30.7
+   "share": 30.6
   },
   {
    "word": "energi",
    "count": 285,
    "per_1000": 0.7,
    "speeches": 93,
-   "share": 23.4
+   "share": 23.3
   },
   {
    "word": "kurang",
@@ -1182,14 +1182,14 @@
    "count": 282,
    "per_1000": 0.69,
    "speeches": 121,
-   "share": 30.4
+   "share": 30.3
   },
   {
    "word": "menjaga",
    "count": 282,
    "per_1000": 0.69,
    "speeches": 101,
-   "share": 25.4
+   "share": 25.3
   },
   {
    "word": "politik",
@@ -1203,14 +1203,14 @@
    "count": 278,
    "per_1000": 0.68,
    "speeches": 109,
-   "share": 27.4
+   "share": 27.3
   },
   {
    "word": "pembangunan",
    "count": 277,
    "per_1000": 0.68,
    "speeches": 103,
-   "share": 25.9
+   "share": 25.8
   },
   {
    "word": "berdehem",
@@ -1224,7 +1224,7 @@
    "count": 275,
    "per_1000": 0.67,
    "speeches": 135,
-   "share": 33.9
+   "share": 33.8
   },
   {
    "word": "putih",
@@ -1238,21 +1238,21 @@
    "count": 268,
    "per_1000": 0.65,
    "speeches": 78,
-   "share": 19.6
+   "share": 19.5
   },
   {
    "word": "merah",
    "count": 266,
    "per_1000": 0.65,
    "speeches": 115,
-   "share": 28.9
+   "share": 28.8
   },
   {
    "word": "teknologi",
    "count": 264,
-   "per_1000": 0.65,
+   "per_1000": 0.64,
    "speeches": 87,
-   "share": 21.9
+   "share": 21.8
   },
   {
    "word": "memiliki",
@@ -1273,28 +1273,28 @@
    "count": 261,
    "per_1000": 0.64,
    "speeches": 103,
-   "share": 25.9
+   "share": 25.8
   },
   {
    "word": "semuanya",
    "count": 257,
    "per_1000": 0.63,
    "speeches": 125,
-   "share": 31.4
+   "share": 31.3
   },
   {
    "word": "subianto",
    "count": 254,
    "per_1000": 0.62,
    "speeches": 124,
-   "share": 31.2
+   "share": 31.1
   },
   {
    "word": "saat",
    "count": 253,
    "per_1000": 0.62,
    "speeches": 124,
-   "share": 31.2
+   "share": 31.1
   },
   {
    "word": "masa",
@@ -1308,7 +1308,7 @@
    "count": 251,
    "per_1000": 0.61,
    "speeches": 105,
-   "share": 26.4
+   "share": 26.3
   },
   {
    "word": "kembali",
@@ -1322,34 +1322,34 @@
    "count": 248,
    "per_1000": 0.61,
    "speeches": 87,
-   "share": 21.9
+   "share": 21.8
   },
   {
    "word": "mengerti",
    "count": 247,
    "per_1000": 0.6,
    "speeches": 81,
-   "share": 20.4
+   "share": 20.3
   },
   {
    "word": "penuh",
    "count": 246,
    "per_1000": 0.6,
    "speeches": 105,
-   "share": 26.4
+   "share": 26.3
   },
   {
    "word": "pernah",
    "count": 246,
    "per_1000": 0.6,
    "speeches": 93,
-   "share": 23.4
+   "share": 23.3
   }
  ],
  "length_histogram": [
   {
    "label": "0,5",
-   "count": 229
+   "count": 230
   },
   {
    "label": "1",
@@ -1380,7 +1380,7 @@
    "count": 9
   }
  ],
- "length_histogram_max": 229,
+ "length_histogram_max": 230,
  "per_year_words": [
   {
    "year": "2024",
@@ -1476,27 +1476,27 @@
   },
   {
    "year": "2026",
-   "tokens": 210377,
+   "tokens": 210572,
    "top": [
     {
      "word": "indonesia",
-     "count": 2259,
-     "per_1000": 10.74
+     "count": 2260,
+     "per_1000": 10.73
     },
     {
      "word": "harus",
      "count": 1256,
-     "per_1000": 5.97
+     "per_1000": 5.96
     },
     {
      "word": "rakyat",
      "count": 1207,
-     "per_1000": 5.74
+     "per_1000": 5.73
     },
     {
      "word": "bangsa",
      "count": 1201,
-     "per_1000": 5.71
+     "per_1000": 5.7
     },
     {
      "word": "tahun",
@@ -1506,17 +1506,17 @@
     {
      "word": "negara",
      "count": 950,
-     "per_1000": 4.52
+     "per_1000": 4.51
     },
     {
      "word": "musik",
      "count": 931,
-     "per_1000": 4.43
+     "per_1000": 4.42
     },
     {
      "word": "presiden",
      "count": 870,
-     "per_1000": 4.14
+     "per_1000": 4.13
     }
    ]
   }
@@ -1534,8 +1534,8 @@
   },
   {
    "year": "2026",
-   "speeches": 155,
-   "tokens": 210377
+   "speeches": 156,
+   "tokens": 210572
   }
  ]
 }
