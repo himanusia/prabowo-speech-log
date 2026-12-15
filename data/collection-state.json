@@ -1,21 +1,19 @@
 {
- "generated_at": "2026-12-14T20:39:09+07:00",
+ "generated_at": "2026-12-15T20:38:07+07:00",
  "channel_total": 4982,
  "era_total": 998,
- "worklist_total": 311,
+ "worklist_total": 310,
  "counts": {
-  "ok_belum_masuk_arsip": 1,
   "tanpa_track": 307,
   "panel_kosong": 3
  },
  "by_kind": {
-  "ambigu": {
-   "ok_belum_masuk_arsip": 1,
-   "tanpa_track": 186,
-   "panel_kosong": 3
-  },
   "kunjungan": {
    "tanpa_track": 119
+  },
+  "ambigu": {
+   "tanpa_track": 186,
+   "panel_kosong": 3
   },
   "keterangan_pers": {
    "tanpa_track": 1
@@ -25,7 +23,7 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 1,
+ "perlu_impor": 0,
  "blocked_suspected": false,
  "block_tail": [
   "no_indonesian_track",
@@ -38,14 +36,6 @@
   "ok"
  ],
  "rows": [
-  {
-   "video_id": "zTYbuaByRuQ",
-   "title": "Indonesia and the United States Agree on Seven Strategic Partnerships Worth USD 3.4 Billion, Dec ...",
-   "kind": "ambigu",
-   "date": null,
-   "state": "ok_belum_masuk_arsip",
-   "detail": ""
-  },
   {
    "video_id": "D_AUpIUHNkk",
    "title": "Presiden Prabowo Tiba di Miami untuk Hadiri KTT G20, 12 Desember 2026",
