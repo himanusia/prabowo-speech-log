@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-18-highlight-kunjungan-di-ktt-g20-miami",
+ "video_id": "j1SE16Hejpo",
+ "date": "2026-12-18",
+ "date_precise": false,
+ "title": "[HIGHLIGHT] Kunjungan Presiden Prabowo di KTT G20 Miami",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=j1SE16Hejpo",
+ "duration_s": 156,
+ "duration_hms": "2:36",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 13,
+ "token_count": 140,
+ "unique_word_count": 88,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "j1SE16Hejpo",
+   "url": "https://www.youtube.com/watch?v=j1SE16Hejpo",
+   "title": "[HIGHLIGHT] Kunjungan Presiden Prabowo di KTT G20 Miami",
+   "channel": "Sekretariat Presiden",
+   "canonical": true,
+   "published": "2026-12-18"
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 1
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 9.0,
+   "d": 43.0,
+   "text": "[music] Yes, I'm very pleased that in the last year our bilateral trade increasing. So I think this uh more than 300 billion dollars is very significant because in our plan for our downstream uh industrialization plan we need foreign direct investment of 618 billion US."
+  },
+  {
+   "t": 52.0,
+   "d": 50.0,
+   "text": "So basically we have reached more than half the halfway point. [applause] [music] Indonesia has been blessed."
+  },
+  {
+   "t": 102.0,
+   "d": 14.0,
+   "text": "because we are at peace with our neighbors and our philosophy that we strongly hold is 1,000 [music] friends too few, one enemy too many."
+  },
+  {
+   "t": 116.0,
+   "d": 46.0,
+   "text": "We believe [music] once again under your leadership we can have a breakthrough in Gaza and uh the route towards a two-state solution because in our opinion the only route to peace in Palestine is [music] two-state solution. With peace in the region of the Middle East, this will contribute to global peace."
+  },
+  {
+   "t": 162.0,
+   "d": 3.0,
+   "text": "is amazing. We love you."
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "kunjungan",
+  "date_source": "tanggal unggah YouTube (dikonversi ke WIB), bukan tanggal acara",
+  "date_from_upload": true
+ },
+ "title_tampilan": "Kunjungan Presiden Prabowo di KTT G20 Miami"
+}

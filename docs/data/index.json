@@ -10773,5 +10773,31 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 1
   }
+ },
+ {
+  "id": "2026-12-18-highlight-kunjungan-di-ktt-g20-miami",
+  "date": "2026-12-18",
+  "title": "[HIGHLIGHT] Kunjungan Presiden Prabowo di KTT G20 Miami",
+  "channel": "Sekretariat Presiden",
+  "video_id": "j1SE16Hejpo",
+  "youtube_url": "https://www.youtube.com/watch?v=j1SE16Hejpo",
+  "duration_s": 156,
+  "duration_hms": "2:36",
+  "token_count": 140,
+  "unique_word_count": 88,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 5,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 0,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 1
+  }
  }
 ]

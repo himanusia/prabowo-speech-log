@@ -1,15 +1,17 @@
 {
- "generated_at": "2026-12-17T20:41:21+07:00",
- "channel_total": 4982,
- "era_total": 998,
- "worklist_total": 310,
+ "generated_at": "2026-12-18T20:38:48+07:00",
+ "channel_total": 4984,
+ "era_total": 1000,
+ "worklist_total": 312,
  "counts": {
-  "tanpa_track": 307,
+  "tanpa_track": 308,
+  "ok_belum_masuk_arsip": 1,
   "panel_kosong": 3
  },
  "by_kind": {
   "kunjungan": {
-   "tanpa_track": 119
+   "tanpa_track": 120,
+   "ok_belum_masuk_arsip": 1
   },
   "ambigu": {
    "tanpa_track": 186,
@@ -23,12 +25,12 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 0,
+ "perlu_impor": 1,
  "blocked_suspected": false,
  "block_tail": [
+  "ok",
+  "ok",
   "no_indonesian_track",
-  "ok",
-  "ok",
   "ok",
   "no_indonesian_track",
   "ok",
@@ -36,6 +38,22 @@
   "ok"
  ],
  "rows": [
+  {
+   "video_id": "BXN2EXZjnt4",
+   "title": "Tiba di Tanah Air Jelang Malam Usai KTT G20, Presiden Prabowo Pimpin Ratas di Halim, 18-12-2026",
+   "kind": "kunjungan",
+   "date": "2026-00-00?",
+   "state": "tanpa_track",
+   "detail": ""
+  },
+  {
+   "video_id": "j1SE16Hejpo",
+   "title": "[HIGHLIGHT] President Prabowo's Visit to the G20 Summit in Miami",
+   "kind": "kunjungan",
+   "date": null,
+   "state": "ok_belum_masuk_arsip",
+   "detail": ""
+  },
   {
    "video_id": "D_AUpIUHNkk",
    "title": "Presiden Prabowo Tiba di Miami untuk Hadiri KTT G20, 12 Desember 2026",

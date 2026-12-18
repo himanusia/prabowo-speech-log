@@ -1,0 +1,96 @@
+{
+ "id": "j1SE16Hejpo",
+ "url": "https://www.youtube.com/watch?v=j1SE16Hejpo",
+ "title": "[HIGHLIGHT] Kunjungan Presiden Prabowo di KTT G20 Miami",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 13,
+ "raw_snippets": [
+  {
+   "text": "[music]",
+   "start": 9.0,
+   "duration": 16
+  },
+  {
+   "text": "Yes, I'm very pleased that in the last year our bilateral trade increasing. So I think this uh more than 300",
+   "start": 25.0,
+   "duration": 9
+  },
+  {
+   "text": "billion dollars is very significant because in our plan for our downstream",
+   "start": 34.0,
+   "duration": 8
+  },
+  {
+   "text": "uh industrialization plan we need foreign direct investment of 618 billion US.",
+   "start": 42.0,
+   "duration": 10
+  },
+  {
+   "text": "So basically we have reached more than half the",
+   "start": 52.0,
+   "duration": 6
+  },
+  {
+   "text": "halfway point. [applause]",
+   "start": 58.0,
+   "duration": 33
+  },
+  {
+   "text": "[music]",
+   "start": 91.0,
+   "duration": 8
+  },
+  {
+   "text": "Indonesia has been blessed.",
+   "start": 99.0,
+   "duration": 3
+  },
+  {
+   "text": "because we are at peace with our neighbors and our philosophy that we strongly hold is 1,000 [music] friends too few, one enemy too many.",
+   "start": 102.0,
+   "duration": 14
+  },
+  {
+   "text": "We believe [music] once again under your leadership we can have a breakthrough in Gaza and uh",
+   "start": 116.0,
+   "duration": 10
+  },
+  {
+   "text": "the route towards a two-state solution because in our opinion the only route to",
+   "start": 126.0,
+   "duration": 8
+  },
+  {
+   "text": "peace in Palestine is [music] two-state solution. With peace in the region of the Middle East, this will contribute to global peace.",
+   "start": 134.0,
+   "duration": 28
+  },
+  {
+   "text": "is amazing. We love you.",
+   "start": 162.0,
+   "duration": 3
+  }
+ ]
+}
