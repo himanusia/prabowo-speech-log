@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T20:37:09+07:00",
+ "generated_at": "2026-12-19T20:37:21+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 1000,
  "channel_total": 4984,
  "era_total": 1000,
- "already_in_archive": 799,
+ "already_in_archive": 800,
  "counts": {
   "kunjungan": 206,
   "ambigu": 616,
@@ -13,7 +13,7 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "kunjungan": 121,
+  "kunjungan": 120,
   "bukan_prabowo": 95,
   "ambigu": 189,
   "keterangan_pers": 1,
@@ -36,7 +36,7 @@
    "date": null,
    "date_precise": false,
    "kind": "kunjungan",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "zTYbuaByRuQ",
@@ -9027,15 +9027,6 @@
    "title": "Tiba di Tanah Air Jelang Malam Usai KTT G20, Presiden Prabowo Pimpin Ratas di Halim, 18-12-2026",
    "position": 0,
    "date": "2026-00-00?",
-   "date_precise": false,
-   "kind": "kunjungan",
-   "status": "pending"
-  },
-  {
-   "video_id": "j1SE16Hejpo",
-   "title": "[HIGHLIGHT] President Prabowo's Visit to the G20 Summit in Miami",
-   "position": 1,
-   "date": null,
    "date_precise": false,
    "kind": "kunjungan",
    "status": "pending"

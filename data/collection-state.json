@@ -1,17 +1,15 @@
 {
- "generated_at": "2026-12-18T20:38:48+07:00",
+ "generated_at": "2026-12-19T20:37:22+07:00",
  "channel_total": 4984,
  "era_total": 1000,
- "worklist_total": 312,
+ "worklist_total": 311,
  "counts": {
   "tanpa_track": 308,
-  "ok_belum_masuk_arsip": 1,
   "panel_kosong": 3
  },
  "by_kind": {
   "kunjungan": {
-   "tanpa_track": 120,
-   "ok_belum_masuk_arsip": 1
+   "tanpa_track": 120
   },
   "ambigu": {
    "tanpa_track": 186,
@@ -25,7 +23,7 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 1,
+ "perlu_impor": 0,
  "blocked_suspected": false,
  "block_tail": [
   "ok",
@@ -44,14 +42,6 @@
    "kind": "kunjungan",
    "date": "2026-00-00?",
    "state": "tanpa_track",
-   "detail": ""
-  },
-  {
-   "video_id": "j1SE16Hejpo",
-   "title": "[HIGHLIGHT] President Prabowo's Visit to the G20 Summit in Miami",
-   "kind": "kunjungan",
-   "date": null,
-   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {
