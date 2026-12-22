@@ -1,0 +1,76 @@
+{
+ "id": "HYgzneaOcnA",
+ "url": "https://www.youtube.com/watch?v=HYgzneaOcnA",
+ "title": "Pertama Kali Pohon Natal Di Depan Istana Presiden",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 9,
+ "raw_snippets": [
+  {
+   "text": "Saya pikir ini baru pertama kalinya ada pohon Natal di depan istana.",
+   "start": 0.0,
+   "duration": 13
+  },
+  {
+   "text": "Jadi intinya begini. Atas instruksi Bapak Presiden, istana membuat pohon Natal dan ornamen Tahun Baru 2027 persis",
+   "start": 13.0,
+   "duration": 10
+  },
+  {
+   "text": "di depan istana Presiden. Saya pikir ini baru pertama kalinya ada po Natal di depan istana. Tingginya awalnya 13 m",
+   "start": 23.0,
+   "duration": 7
+  },
+  {
+   "text": "kemudian ditambah menjadi lebih dari 17 m. Nah, jadi dalam 2 tahun pemerintahan istana sudah membuka istura istana untuk",
+   "start": 30.0,
+   "duration": 9
+  },
+  {
+   "text": "rakyat, untuk anak-anak sekolah, untuk saudara-saudara kita yang di fabel, dan untuk teman-teman mahasiswa. Nah,",
+   "start": 39.0,
+   "duration": 8
+  },
+  {
+   "text": "sekarang Bapak Presiden ingin seluruh warga merasakan toleransi, kebersamaan,",
+   "start": 47.0,
+   "duration": 7
+  },
+  {
+   "text": "dan keceriaan dalam merayakan hari Natal dan tahun baru. Nah, untuk itulah makanya ada pohon Natal di depan istana",
+   "start": 54.0,
+   "duration": 7
+  },
+  {
+   "text": "ya. Enggak kalah lah dengan yang di White House. Jadi, silakan seluruh warga sangat dipersilakan untuk datang dan",
+   "start": 61.0,
+   "duration": 8
+  },
+  {
+   "text": "melihat pohon Natal di depan istana. Itu aja. Terima kasih.",
+   "start": 69.0,
+   "duration": 3
+  }
+ ]
+}

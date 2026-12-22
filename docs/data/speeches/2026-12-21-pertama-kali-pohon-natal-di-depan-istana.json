@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-21-pertama-kali-pohon-natal-di-depan-istana",
+ "video_id": "HYgzneaOcnA",
+ "date": "2026-12-21",
+ "date_precise": false,
+ "title": "Pertama Kali Pohon Natal Di Depan Istana Presiden",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=HYgzneaOcnA",
+ "duration_s": 72,
+ "duration_hms": "1:12",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 9,
+ "token_count": 133,
+ "unique_word_count": 76,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "HYgzneaOcnA",
+   "url": "https://www.youtube.com/watch?v=HYgzneaOcnA",
+   "title": "Pertama Kali Pohon Natal Di Depan Istana Presiden",
+   "channel": "Sekretariat Presiden",
+   "canonical": true,
+   "published": "2026-12-21"
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 1,
+  "kesehatan_dan_gizi": 2,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 1
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 0.0,
+   "d": 13.0,
+   "text": "Saya pikir ini baru pertama kalinya ada pohon Natal di depan istana."
+  },
+  {
+   "t": 13.0,
+   "d": 34.0,
+   "text": "Jadi intinya begini. Atas instruksi Bapak Presiden, istana membuat pohon Natal dan ornamen Tahun Baru 2027 persis di depan istana Presiden. Saya pikir ini baru pertama kalinya ada po Natal di depan istana. Tingginya awalnya 13 m kemudian ditambah menjadi lebih dari 17 m. Nah, jadi dalam 2 tahun pemerintahan istana sudah membuka istura istana untuk rakyat, untuk anak-anak sekolah, untuk saudara-saudara kita yang di fabel, dan untuk teman-teman mahasiswa. Nah,"
+  },
+  {
+   "t": 47.0,
+   "d": 25.0,
+   "text": "sekarang Bapak Presiden ingin seluruh warga merasakan toleransi, kebersamaan, dan keceriaan dalam merayakan hari Natal dan tahun baru. Nah, untuk itulah makanya ada pohon Natal di depan istana ya. Enggak kalah lah dengan yang di White House. Jadi, silakan seluruh warga sangat dipersilakan untuk datang dan melihat pohon Natal di depan istana. Itu aja. Terima kasih."
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu",
+  "date_source": "tanggal unggah YouTube (dikonversi ke WIB), bukan tanggal acara",
+  "date_from_upload": true
+ }
+}

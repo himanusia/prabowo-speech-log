@@ -10799,5 +10799,31 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 1
   }
+ },
+ {
+  "id": "2026-12-21-pertama-kali-pohon-natal-di-depan-istana",
+  "date": "2026-12-21",
+  "title": "Pertama Kali Pohon Natal Di Depan Istana Presiden",
+  "channel": "Sekretariat Presiden",
+  "video_id": "HYgzneaOcnA",
+  "youtube_url": "https://www.youtube.com/watch?v=HYgzneaOcnA",
+  "duration_s": 72,
+  "duration_hms": "1:12",
+  "token_count": 133,
+  "unique_word_count": 76,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 3,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 1,
+   "kesehatan_dan_gizi": 2,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 1
+  }
  }
 ]
