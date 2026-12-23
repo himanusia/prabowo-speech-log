@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T20:39:12+07:00",
+ "generated_at": "2026-12-23T20:36:47+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 1001,
  "channel_total": 4985,
  "era_total": 1001,
- "already_in_archive": 800,
+ "already_in_archive": 801,
  "counts": {
   "ambigu": 617,
   "kunjungan": 206,
@@ -13,9 +13,9 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "ambigu": 190,
   "kunjungan": 120,
   "bukan_prabowo": 95,
+  "ambigu": 189,
   "keterangan_pers": 1,
   "pidato": 1
  },
@@ -27,7 +27,7 @@
    "date": null,
    "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "BXN2EXZjnt4",
@@ -9031,15 +9031,6 @@
   }
  ],
  "todo": [
-  {
-   "video_id": "HYgzneaOcnA",
-   "title": "First Time a Christmas Tree Is in Front of the Presidential Palace",
-   "position": 0,
-   "date": null,
-   "date_precise": false,
-   "kind": "ambigu",
-   "status": "pending"
-  },
   {
    "video_id": "BXN2EXZjnt4",
    "title": "Tiba di Tanah Air Jelang Malam Usai KTT G20, Presiden Prabowo Pimpin Ratas di Halim, 18-12-2026",
