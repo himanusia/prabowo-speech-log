@@ -1,19 +1,21 @@
 {
- "generated_at": "2026-12-23T20:36:48+07:00",
- "channel_total": 4985,
- "era_total": 1001,
- "worklist_total": 311,
+ "generated_at": "2026-12-24T21:39:41+07:00",
+ "channel_total": 1470,
+ "era_total": 1004,
+ "worklist_total": 314,
  "counts": {
+  "menunggu": 3,
   "tanpa_track": 308,
   "panel_kosong": 3
  },
  "by_kind": {
-  "kunjungan": {
-   "tanpa_track": 120
-  },
   "ambigu": {
+   "menunggu": 3,
    "tanpa_track": 186,
    "panel_kosong": 3
+  },
+  "kunjungan": {
+   "tanpa_track": 120
   },
   "keterangan_pers": {
    "tanpa_track": 1
@@ -22,7 +24,7 @@
    "tanpa_track": 1
   }
  },
- "remaining": 3,
+ "remaining": 6,
  "perlu_impor": 0,
  "blocked_suspected": false,
  "block_tail": [
@@ -36,6 +38,30 @@
   "ok"
  ],
  "rows": [
+  {
+   "video_id": "I7EHWV-0ark",
+   "title": "President Prabowo Wishes Merry Christmas 2026, Calls on Citizens to Strengthen National Unity, De...",
+   "kind": "ambigu",
+   "date": "2026-00-00?",
+   "state": "menunggu",
+   "detail": ""
+  },
+  {
+   "video_id": "tCJz9_Gbw9E",
+   "title": "Christmas Sparkle at the Palace, the Warmth of Togetherness in Diversity",
+   "kind": "ambigu",
+   "date": null,
+   "state": "menunggu",
+   "detail": ""
+  },
+  {
+   "video_id": "dLsuVEzyx-E",
+   "title": "Mass Mortgage Signing for 71,000 Subsidized Housing Units and 1 Trillion Rupiah in Housing Micro-...",
+   "kind": "ambigu",
+   "date": null,
+   "state": "menunggu",
+   "detail": ""
+  },
   {
    "video_id": "BXN2EXZjnt4",
    "title": "Tiba di Tanah Air Jelang Malam Usai KTT G20, Presiden Prabowo Pimpin Ratas di Halim, 18-12-2026",
