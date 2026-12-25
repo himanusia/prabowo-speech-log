@@ -10825,5 +10825,83 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 1
   }
+ },
+ {
+  "id": "2026-12-23-akad-massal-71-000-unit-kpr-rumah",
+  "date": "2026-12-23",
+  "title": "Akad Massal 71.000 Unit KPR Rumah Subsidi dan KUR Perumahan 1 Triliun Rupiah = 4.265 UMKM",
+  "channel": "Sekretariat Presiden",
+  "video_id": "dLsuVEzyx-E",
+  "youtube_url": "https://www.youtube.com/watch?v=dLsuVEzyx-E",
+  "duration_s": 128,
+  "duration_hms": "2:08",
+  "token_count": 214,
+  "unique_word_count": 122,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 6,
+  "topics": {
+   "pangan": 1,
+   "ekonomi": 1,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 10,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 3
+  }
+ },
+ {
+  "id": "2026-12-24-gemerlap-natal-di-istana-hangatnya-kebersamaan-dalam",
+  "date": "2026-12-24",
+  "title": "Gemerlap Natal di Istana, Hangatnya Kebersamaan dalam Keberagaman",
+  "channel": "Sekretariat Presiden",
+  "video_id": "tCJz9_Gbw9E",
+  "youtube_url": "https://www.youtube.com/watch?v=tCJz9_Gbw9E",
+  "duration_s": 80,
+  "duration_hms": "1:20",
+  "token_count": 129,
+  "unique_word_count": 85,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 4,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 1,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 0
+  }
+ },
+ {
+  "id": "2026-12-24-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh",
+  "date": "2026-12-24",
+  "title": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa, 24 Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "I7EHWV-0ark",
+  "youtube_url": "https://www.youtube.com/watch?v=I7EHWV-0ark",
+  "duration_s": 170,
+  "duration_hms": "2:50",
+  "token_count": 227,
+  "unique_word_count": 133,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 17,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 3,
+   "tata_kelola": 1,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 16
+  }
  }
 ]

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T21:39:41+07:00",
- "channel_total": 1470,
+ "generated_at": "2026-12-25T20:35:43+07:00",
+ "channel_total": 2250,
  "era_total": 1004,
  "worklist_total": 314,
  "counts": {
-  "menunggu": 3,
+  "ok_belum_masuk_arsip": 3,
   "tanpa_track": 308,
   "panel_kosong": 3
  },
  "by_kind": {
   "ambigu": {
-   "menunggu": 3,
+   "ok_belum_masuk_arsip": 3,
    "tanpa_track": 186,
    "panel_kosong": 3
   },
@@ -24,16 +24,16 @@
    "tanpa_track": 1
   }
  },
- "remaining": 6,
- "perlu_impor": 0,
+ "remaining": 3,
+ "perlu_impor": 3,
  "blocked_suspected": false,
  "block_tail": [
-  "ok",
   "no_indonesian_track",
   "ok",
   "no_indonesian_track",
   "ok",
-  "no_indonesian_track",
+  "ok",
+  "ok",
   "ok",
   "ok"
  ],
@@ -43,7 +43,7 @@
    "title": "President Prabowo Wishes Merry Christmas 2026, Calls on Citizens to Strengthen National Unity, De...",
    "kind": "ambigu",
    "date": "2026-00-00?",
-   "state": "menunggu",
+   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {
@@ -51,7 +51,7 @@
    "title": "Christmas Sparkle at the Palace, the Warmth of Togetherness in Diversity",
    "kind": "ambigu",
    "date": null,
-   "state": "menunggu",
+   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {
@@ -59,7 +59,7 @@
    "title": "Mass Mortgage Signing for 71,000 Subsidized Housing Units and 1 Trillion Rupiah in Housing Micro-...",
    "kind": "ambigu",
    "date": null,
-   "state": "menunggu",
+   "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {

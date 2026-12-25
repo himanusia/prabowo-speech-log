@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-24-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh",
+ "video_id": "I7EHWV-0ark",
+ "date": "2026-12-24",
+ "date_precise": true,
+ "title": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa, 24 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=I7EHWV-0ark",
+ "duration_s": 170,
+ "duration_hms": "2:50",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 25,
+ "token_count": 227,
+ "unique_word_count": 133,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "I7EHWV-0ark",
+   "url": "https://www.youtube.com/watch?v=I7EHWV-0ark",
+   "title": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa, 24 Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 3,
+  "tata_kelola": 1,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 16
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 1.0,
+   "d": 14.0,
+   "text": "Salam sejahtera bagi kita semua, saudara-saudara sebangsa dan setanah air, khususnya saudara-saudaraku umat Kristiani yang saya cintai."
+  },
+  {
+   "t": 15.0,
+   "d": 15.0,
+   "text": "Atas nama pemerintah Republik Indonesia dan atas nama pribadi saya ucapkan selamat Natal tahun 2026 kepada seluruh umat Kristiani di Indonesia."
+  },
+  {
+   "t": 30.0,
+   "d": 3.0,
+   "text": "dan di mana pun saudara berada."
+  },
+  {
+   "t": 33.0,
+   "d": 21.0,
+   "text": "Semoga damai dan sukacita Natal senantiasa memenuhi hati kita, menguatkan keluarga kita, mempererat toleransi di antara kita, serta membawa harapan dan kebahagiaan bagi seluruh rakyat Indonesia."
+  },
+  {
+   "t": 54.0,
+   "d": 10.0,
+   "text": "Natal mengajarkan kepada kita tentang kasih, ketulusan, pengorbanan, dan kepedulian terhadap sesama."
+  },
+  {
+   "t": 64.0,
+   "d": 7.0,
+   "text": "Nilai-nilai luhur yang sangat penting dalam kehidupan kita sebagai sebuah bangsa."
+  },
+  {
+   "t": 71.0,
+   "d": 19.0,
+   "text": "Di tengah berbagai tantangan yang kita hadapi, marilah kita terus mengulurkan tangan kepada mereka yang membutuhkan, menguatkan mereka yang sedang menghadapi kesulitan, dan menghadirkan harapan bagi mereka yang sedang berjuang."
+  },
+  {
+   "t": 90.0,
+   "d": 9.0,
+   "text": "Saudara-saudara sekalian, Indonesia adalah rumah kita bersama, rumah bagi seluruh anak bangsa."
+  },
+  {
+   "t": 99.0,
+   "d": 13.0,
+   "text": "Setiap warga negara berhak hidup dengan aman, damai, bermartabat, serta menjalankan ibadah sesuai agama dan keyakinannya."
+  },
+  {
+   "t": 112.0,
+   "d": 14.0,
+   "text": "Kita boleh berbeda agama, suku, budaya, dan latar belakang. Namun kita adalah satu bangsa, satu tanah air, dan satu keluarga besar Indonesia."
+  },
+  {
+   "t": 126.0,
+   "d": 3.0,
+   "text": "Marilah kita saling menghormati."
+  },
+  {
+   "t": 129.0,
+   "d": 5.0,
+   "text": "Saling menjaga, saling menguatkan."
+  },
+  {
+   "t": 134.0,
+   "d": 6.0,
+   "text": "Karena kekuatan terbesar bangsa Indonesia adalah persatuan rakyatnya."
+  },
+  {
+   "t": 140.0,
+   "d": 14.0,
+   "text": "Mari kita jadikan damai Natal sebagai semangat untuk merawat persaudaraan, mempererat kebersamaan, dan memperkokoh persatuan bangsa."
+  },
+  {
+   "t": 154.0,
+   "d": 6.0,
+   "text": "Sekali lagi saya ucapkan selamat Natal 2026."
+  },
+  {
+   "t": 160.0,
+   "d": 8.0,
+   "text": "Semoga kasih dan kedamaian senantiasa menyertai kita semua. Terima kasih."
+  },
+  {
+   "t": 168.0,
+   "d": 3.0,
+   "text": "Shalom salve. Salam sejahtera bagi kita semua."
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

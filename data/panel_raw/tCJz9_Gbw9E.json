@@ -1,0 +1,81 @@
+{
+ "id": "tCJz9_Gbw9E",
+ "url": "https://www.youtube.com/watch?v=tCJz9_Gbw9E",
+ "title": "Gemerlap Natal di Istana, Hangatnya Kebersamaan dalam Keberagaman",
+ "channel": "Sekretariat Presiden",
+ "selection_reason": "panel_fetch",
+ "discovery_origins": [
+  "official_channel"
+ ],
+ "available_tracks": [
+  {
+   "code": "en",
+   "name": "English (auto-generated)",
+   "generated": true
+  },
+  {
+   "code": "id",
+   "name": "Indonesian (auto-generated)",
+   "generated": true
+  }
+ ],
+ "status": "ok",
+ "language": "Indonesian (auto-generated)",
+ "language_code": "id",
+ "is_generated": true,
+ "is_translatable": true,
+ "fetch_method": "transcript_panel",
+ "snippet_count": 10,
+ "raw_snippets": [
+  {
+   "text": "Dan kita kan emang anak rantau ya. Kita kebetulan ngek di sini dekat gitu. Wow gitu luar biasa gitu. Pohon Natal ini paling keren.",
+   "start": 0.0,
+   "duration": 8
+  },
+  {
+   "text": "[musik]",
+   "start": 8.0,
+   "duration": 5
+  },
+  {
+   "text": "[musik]",
+   "start": 13.0,
+   "duration": 13
+  },
+  {
+   "text": "Ya, itu memang contoh dari toleransi umat beragama ya.",
+   "start": 26.0,
+   "duration": 5
+  },
+  {
+   "text": "Jadi enggak ada masalah sih. Bagus itu ya. Eh, luar biasa ya, Pak ya. Apalagi kami pendatang yang baru datang ke sini",
+   "start": 31.0,
+   "duration": 8
+  },
+  {
+   "text": "melihat ornamen-ornamen seperti ini rasanya sangat-sangat luar biasa. Sangat bangga nih.",
+   "start": 39.0,
+   "duration": 13
+  },
+  {
+   "text": "Pertama ada konser dariC juga terus bisa worship sama-sama. Terus juga baru",
+   "start": 52.0,
+   "duration": 7
+  },
+  {
+   "text": "pertama kali kan ya pohon Natal sebesar ini di sini. Oke, kepada Bapak Presiden Prabowo terima kasih sudah membuat acara",
+   "start": 59.0,
+   "duration": 9
+  },
+  {
+   "text": "yang meriah di depan Monas, depan istana. Begitu meriah bagi kami umat Kristiani. Ada pohon Natal yang sangat-sangat indah. Sekali lagi Bapak",
+   "start": 68.0,
+   "duration": 9
+  },
+  {
+   "text": "terima kasih buat acara ini. Tuhan memberkati.",
+   "start": 77.0,
+   "duration": 3
+  }
+ ]
+}

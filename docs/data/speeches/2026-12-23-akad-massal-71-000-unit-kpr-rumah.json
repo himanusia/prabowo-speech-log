@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-23-akad-massal-71-000-unit-kpr-rumah",
+ "video_id": "dLsuVEzyx-E",
+ "date": "2026-12-23",
+ "date_precise": false,
+ "title": "Akad Massal 71.000 Unit KPR Rumah Subsidi dan KUR Perumahan 1 Triliun Rupiah = 4.265 UMKM",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=dLsuVEzyx-E",
+ "duration_s": 128,
+ "duration_hms": "2:08",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 17,
+ "token_count": 214,
+ "unique_word_count": 122,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "dLsuVEzyx-E",
+   "url": "https://www.youtube.com/watch?v=dLsuVEzyx-E",
+   "title": "Akad Massal 71.000 Unit KPR Rumah Subsidi dan KUR Perumahan 1 Triliun Rupiah = 4.265 UMKM",
+   "channel": "Sekretariat Presiden",
+   "canonical": true,
+   "published": "2026-12-23"
+  }
+ ],
+ "topics": {
+  "pangan": 1,
+  "ekonomi": 1,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 10,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 3
+ },
+ "policy_signals": {
+  "Rumah subsidi": {
+   "count": 4
+  }
+ },
+ "transcript": [
+  {
+   "t": 4.0,
+   "d": 24.0,
+   "text": "[musik] Hari ini kita dapat hadir di acara akad masaal 71.000 unit rumah subsidi yang tersebar di 37 provinsi dan 150 titik."
+  },
+  {
+   "t": 28.0,
+   "d": 41.0,
+   "text": "Tugas negara dalam melindungi antara lain harus bisa menyelenggarakan, membuat sehingga rakyat bisa memiliki sandang, pangan, dan papan. Kita telah realisasikan cita-cita menjadi wujud realita yang hari ini kita wujudkan dalam 71.000 perumahan. Saya melihat dari TikTok ada rumah subsidi angsurannya kok ringan gitu. Jadi saya kayaknya mampu gitu loh. [musik] Sangat terbantu saya sangat terbantu karena ada program ini saya bisa memiliki rumah. Saya banyak-banyak terima kasih kepada Bapak Presiden."
+  },
+  {
+   "t": 69.0,
+   "d": 25.0,
+   "text": "Saya kan masih tinggal [musik] sama orang tua, pengin punya rumah sendiri, akhirnya cari tahu. Ya, saya mau mengucapkan terima kasih [musik] kepada Bapak Presiden Prabowo karena dengan adanya program rumah subsidi ini ee kami semua bisa memiliki rumah sendiri [musik] dengan angsuran yang terjangkau dan semoga ke depannya program ini semakin berkembang. Jadi, semakin banyak [musik] masyarakat Indonesia yang"
+  },
+  {
+   "t": 94.0,
+   "d": 13.0,
+   "text": "memiliki rumah sendiri. Terima kasih kepada Bapak Presiden. Berkat program Rumah Subsidi ini saya bisa memiliki rumah dengan DP yang terjangkau dan ciciran juga terjangkau. Proses mudah."
+  },
+  {
+   "t": 107.0,
+   "d": 22.0,
+   "text": "apa sangat bermanfaatlah bagi selaku saya selaku pelaku UMKM bisa memiliki rumah ini. Alhamdulillah semuanya bisa bergerak mulai dari memecah batu, gali pasir dan lain sebagainya, tukang dan lain sebagainya sangat-sangat bisa menyerap tenaga kerja yang ada."
+  },
+  {
+   "t": 129.0,
+   "d": 3.0,
+   "text": "[musik]"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu",
+  "date_source": "tanggal unggah YouTube (dikonversi ke WIB), bukan tanggal acara",
+  "date_from_upload": true
+ }
+}
