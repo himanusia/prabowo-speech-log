@@ -1,22 +1,21 @@
 # Status pengumpulan
 
-Diperbarui: 2026-12-25T20:35:43+07:00
+Diperbarui: 2026-12-26T20:35:52+07:00
 
 ## Ringkasan
 
 | Keadaan | Jumlah |
 |---|---:|
-| ok_belum_masuk_arsip | 3 |
 | panel_kosong | 3 |
-| tanpa_track | 308 |
+| tanpa_track | 309 |
 
-**Sisa yang masih bisa ditarik: 3** dari 314 video era presiden.
+**Sisa yang masih bisa ditarik: 3** dari 312 video era presiden.
 
 ## Per jenis
 
 | Jenis | Total | Sudah | Sisa |
 |---|---:|---:|---:|
-| ambigu | 192 | 3 | 189 |
+| ambigu | 190 | 0 | 190 |
 | keterangan_pers | 1 | 0 | 1 |
 | kunjungan | 120 | 0 | 120 |
 | pidato | 1 | 0 | 1 |

@@ -1,17 +1,15 @@
 {
- "generated_at": "2026-12-25T20:35:43+07:00",
- "channel_total": 2250,
- "era_total": 1004,
- "worklist_total": 314,
+ "generated_at": "2026-12-26T20:35:52+07:00",
+ "channel_total": 4020,
+ "era_total": 1005,
+ "worklist_total": 312,
  "counts": {
-  "ok_belum_masuk_arsip": 3,
-  "tanpa_track": 308,
+  "tanpa_track": 309,
   "panel_kosong": 3
  },
  "by_kind": {
   "ambigu": {
-   "ok_belum_masuk_arsip": 3,
-   "tanpa_track": 186,
+   "tanpa_track": 187,
    "panel_kosong": 3
   },
   "kunjungan": {
@@ -25,41 +23,25 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 3,
+ "perlu_impor": 0,
  "blocked_suspected": false,
  "block_tail": [
-  "no_indonesian_track",
   "ok",
   "no_indonesian_track",
   "ok",
   "ok",
   "ok",
   "ok",
-  "ok"
+  "ok",
+  "no_indonesian_track"
  ],
  "rows": [
   {
-   "video_id": "I7EHWV-0ark",
-   "title": "President Prabowo Wishes Merry Christmas 2026, Calls on Citizens to Strengthen National Unity, De...",
+   "video_id": "Yc6blGflpd4",
+   "title": "Christmas Joy at the Merdeka Palace Complex, Weaving Togetherness in Diversity, December 25, 2026",
    "kind": "ambigu",
    "date": "2026-00-00?",
-   "state": "ok_belum_masuk_arsip",
-   "detail": ""
-  },
-  {
-   "video_id": "tCJz9_Gbw9E",
-   "title": "Christmas Sparkle at the Palace, the Warmth of Togetherness in Diversity",
-   "kind": "ambigu",
-   "date": null,
-   "state": "ok_belum_masuk_arsip",
-   "detail": ""
-  },
-  {
-   "video_id": "dLsuVEzyx-E",
-   "title": "Mass Mortgage Signing for 71,000 Subsidized Housing Units and 1 Trillion Rupiah in Housing Micro-...",
-   "kind": "ambigu",
-   "date": null,
-   "state": "ok_belum_masuk_arsip",
+   "state": "tanpa_track",
    "detail": ""
   },
   {
