@@ -1,32 +1,32 @@
 {
  "korpus": {
-  "pidato": 402,
-  "token": 410836,
+  "pidato": 403,
+  "token": 410985,
   "catatan": "Hanya pidato era presiden yang bertranskrip Indonesia."
  },
  "istilah": {
   "korupsi": {
    "kemunculan": 401,
    "pidato": 90,
-   "persen_pidato": 22.4,
+   "persen_pidato": 22.3,
    "per_1000": 0.98
   },
   "mbg": {
    "kemunculan": 340,
    "pidato": 82,
-   "persen_pidato": 20.4,
+   "persen_pidato": 20.3,
    "per_1000": 0.83
   },
   "bencana": {
    "kemunculan": 169,
    "pidato": 61,
-   "persen_pidato": 15.2,
+   "persen_pidato": 15.1,
    "per_1000": 0.41
   },
   "danantara": {
    "kemunculan": 119,
    "pidato": 40,
-   "persen_pidato": 10.0,
+   "persen_pidato": 9.9,
    "per_1000": 0.29
   },
   "swasembada": {
@@ -345,22 +345,22 @@
   },
   {
    "kuartal": "2026-Q4",
-   "n": 29,
+   "n": 30,
    "korupsi": {
     "pidato": 3,
-    "persen": 10.3
+    "persen": 10.0
    },
    "mbg": {
     "pidato": 3,
-    "persen": 10.3
+    "persen": 10.0
    },
    "bencana": {
     "pidato": 4,
-    "persen": 13.8
+    "persen": 13.3
    },
    "danantara": {
     "pidato": 1,
-    "persen": 3.4
+    "persen": 3.3
    },
    "swasembada": {
     "pidato": 0,
@@ -368,15 +368,15 @@
    },
    "hilirisasi": {
     "pidato": 3,
-    "persen": 10.3
+    "persen": 10.0
    },
    "sawit": {
     "pidato": 1,
-    "persen": 3.4
+    "persen": 3.3
    },
    "karhutla": {
     "pidato": 2,
-    "persen": 6.9
+    "persen": 6.7
    }
   }
  ],
@@ -384,43 +384,43 @@
   "saya": {
    "kemunculan": 10394,
    "pidato": 364,
-   "persen_pidato": 90.5,
-   "per_1000": 25.3
+   "persen_pidato": 90.3,
+   "per_1000": 25.29
   },
   "kita": {
-   "kemunculan": 15061,
-   "pidato": 367,
+   "kemunculan": 15062,
+   "pidato": 368,
    "persen_pidato": 91.3,
-   "per_1000": 36.66
+   "per_1000": 36.65
   },
   "kami": {
-   "kemunculan": 1427,
-   "pidato": 206,
-   "persen_pidato": 51.2,
+   "kemunculan": 1428,
+   "pidato": 207,
+   "persen_pidato": 51.4,
    "per_1000": 3.47
   },
   "rakyat": {
    "kemunculan": 2344,
    "pidato": 214,
-   "persen_pidato": 53.2,
-   "per_1000": 5.71
+   "persen_pidato": 53.1,
+   "per_1000": 5.7
   },
   "pemerintah": {
    "kemunculan": 749,
    "pidato": 180,
-   "persen_pidato": 44.8,
+   "persen_pidato": 44.7,
    "per_1000": 1.82
   },
   "bangsa": {
    "kemunculan": 2173,
    "pidato": 205,
-   "persen_pidato": 51.0,
+   "persen_pidato": 50.9,
    "per_1000": 5.29
   },
   "negara": {
    "kemunculan": 2205,
    "pidato": 245,
-   "persen_pidato": 60.9,
+   "persen_pidato": 60.8,
    "per_1000": 5.37
   }
  },
@@ -471,14 +471,14 @@
   },
   {
    "periode": "2026-S2",
-   "n": 69,
-   "saya": 21.26,
-   "kita": 35.79,
-   "kami": 3.22,
-   "rakyat": 6.31,
-   "pemerintah": 1.67,
-   "bangsa": 5.39,
-   "negara": 5.01
+   "n": 70,
+   "saya": 21.22,
+   "kita": 35.74,
+   "kami": 3.23,
+   "rakyat": 6.3,
+   "pemerintah": 1.66,
+   "bangsa": 5.38,
+   "negara": 5.0
   }
  ],
  "seri_bahasa": [
@@ -532,9 +532,9 @@
   },
   {
    "kuartal": "2026-Q4",
-   "n": 31,
+   "n": 32,
    "inggris": 3,
-   "persen": 9.7
+   "persen": 9.4
   }
  ],
  "panjang": [
@@ -561,10 +561,10 @@
   },
   {
    "jenis": "hari besar",
-   "n": 26,
-   "median": 227,
+   "n": 27,
+   "median": 213,
    "maks": 5763,
-   "rata2": 1116
+   "rata2": 1081
   },
   {
    "jenis": "lain-lain",

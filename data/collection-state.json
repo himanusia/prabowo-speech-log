@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-26T20:35:52+07:00",
- "channel_total": 4020,
- "era_total": 1005,
- "worklist_total": 312,
+ "generated_at": "2026-12-27T20:37:23+07:00",
+ "channel_total": 4990,
+ "era_total": 1006,
+ "worklist_total": 313,
  "counts": {
+  "ok_belum_masuk_arsip": 1,
   "tanpa_track": 309,
   "panel_kosong": 3
  },
  "by_kind": {
   "ambigu": {
+   "ok_belum_masuk_arsip": 1,
    "tanpa_track": 187,
    "panel_kosong": 3
   },
@@ -23,19 +25,27 @@
   }
  },
  "remaining": 3,
- "perlu_impor": 0,
+ "perlu_impor": 1,
  "blocked_suspected": false,
  "block_tail": [
-  "ok",
   "no_indonesian_track",
   "ok",
   "ok",
   "ok",
   "ok",
   "ok",
-  "no_indonesian_track"
+  "no_indonesian_track",
+  "ok"
  ],
  "rows": [
+  {
+   "video_id": "Ec2FpFh_8q4",
+   "title": "\"Santa Claus is Above the Palace\" Flying Drone Show Enlivens Christmas Celebration at the Palace,...",
+   "kind": "ambigu",
+   "date": null,
+   "state": "ok_belum_masuk_arsip",
+   "detail": ""
+  },
   {
    "video_id": "Yc6blGflpd4",
    "title": "Christmas Joy at the Merdeka Palace Complex, Weaving Togetherness in Diversity, December 25, 2026",

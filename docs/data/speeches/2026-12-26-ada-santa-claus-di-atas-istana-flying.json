@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-26-ada-santa-claus-di-atas-istana-flying",
+ "video_id": "Ec2FpFh_8q4",
+ "date": "2026-12-26",
+ "date_precise": true,
+ "title": "“Ada Santa Claus di Atas Istana” Flying Drone Show Meriahkan Perayaan Natal di Istana, 26-12-2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=Ec2FpFh_8q4",
+ "duration_s": 113,
+ "duration_hms": "1:53",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 21,
+ "token_count": 163,
+ "unique_word_count": 100,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "Ec2FpFh_8q4",
+   "url": "https://www.youtube.com/watch?v=Ec2FpFh_8q4",
+   "title": "“Ada Santa Claus di Atas Istana” Flying Drone Show Meriahkan Perayaan Natal di Istana, 26-12-2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 4,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 1
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 0.0,
+   "d": 53.0,
+   "text": "Aku [musik] [musik] [lonceng] lihat di Instagram kan dan kayaknya menarik banget kan. Makanya aku sengaja dari Tangerang jauh-jauh ke sini mau lihat sengaja bawa anak-anak sengaja datang ke sini emang mau nonton Natalimana [musik] caranya tahu dari TikTok kaget juga e baru pertama kali ada kayak gini terus baru pertama kali ngelihat juga [musik] [lonceng] wah sangat menyenangkan sekali mudah-mudahan tahun depan ada lag ada [musik] lagi ya yang mana nih"
+  },
+  {
+   "t": 53.0,
+   "d": 14.0,
+   "text": "lampu-lampunya bagus sekali [musik] Ya, seru sih baru pertama kali sih jujur ada di Monas ini sih. Makanya kita Bella-bela yang datang juga pengin lihat sih gitu."
+  },
+  {
+   "t": 67.0,
+   "d": 5.0,
+   "text": "Seru banget anak-anak pada senang suka ngelihatnya."
+  },
+  {
+   "t": 72.0,
+   "d": 11.0,
+   "text": "[musik] Bagi kami surprise ya karena selama ini kan sekian [musik] banyak ee periode sekian banyak presiden belum pernah ada."
+  },
+  {
+   "t": 83.0,
+   "d": 5.0,
+   "text": "baru kali ini gitu. Ini sesuatu yang wow, [musik] keren lah."
+  },
+  {
+   "t": 88.0,
+   "d": 8.0,
+   "text": "Luar biasa toleransi yang ada kelihatan banget. Jadi kerukunannya, persaudaraannya semoga berkelanjutan ya."
+  },
+  {
+   "t": 96.0,
+   "d": 8.0,
+   "text": "Harus dijaga dijaga Indonesia merdeka. Aman. Tuhan member harus jaga NKRI."
+  },
+  {
+   "t": 104.0,
+   "d": 9.0,
+   "text": "[musik] [musik] [lonceng]"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}
