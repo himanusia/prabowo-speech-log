@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T20:36:46+07:00",
+ "generated_at": "2026-12-28T20:35:28+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 1006,
  "channel_total": 4990,
  "era_total": 1006,
- "already_in_archive": 804,
+ "already_in_archive": 805,
  "counts": {
   "ambigu": 622,
   "kunjungan": 206,
@@ -13,7 +13,7 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "ambigu": 191,
+  "ambigu": 190,
   "kunjungan": 120,
   "bukan_prabowo": 95,
   "keterangan_pers": 1,
@@ -27,7 +27,7 @@
    "date": null,
    "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "Yc6blGflpd4",
@@ -9076,15 +9076,6 @@
   }
  ],
  "todo": [
-  {
-   "video_id": "Ec2FpFh_8q4",
-   "title": "\"Santa Claus is Above the Palace\" Flying Drone Show Enlivens Christmas Celebration at the Palace,...",
-   "position": 0,
-   "date": null,
-   "date_precise": false,
-   "kind": "ambigu",
-   "status": "pending"
-  },
   {
    "video_id": "Yc6blGflpd4",
    "title": "Christmas Joy at the Merdeka Palace Complex, Weaving Togetherness in Diversity, December 25, 2026",
