@@ -10929,5 +10929,57 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 1
   }
+ },
+ {
+  "id": "2026-12-28-berbagi-sukacita-natal-istana-hadirkan-berkat-natal",
+  "date": "2026-12-28",
+  "title": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat, 28 Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "OosMGAYJTwA",
+  "youtube_url": "https://www.youtube.com/watch?v=OosMGAYJTwA",
+  "duration_s": 99,
+  "duration_hms": "1:39",
+  "token_count": 185,
+  "unique_word_count": 109,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 5,
+  "topics": {
+   "pangan": 1,
+   "ekonomi": 1,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 2,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 2
+  }
+ },
+ {
+  "id": "2026-12-29-resmikan-rsup-jayapura-tekankan-pemerataan-layanan-kesehatan",
+  "date": "2026-12-29",
+  "title": "Resmikan RSUP Jayapura, Presiden Prabowo Tekankan Pemerataan Layanan Kesehatan Berkualitas di Papua",
+  "channel": "Sekretariat Presiden",
+  "video_id": "21PWFt_8GiY",
+  "youtube_url": "https://www.youtube.com/watch?v=21PWFt_8GiY",
+  "duration_s": 221,
+  "duration_hms": "3:41",
+  "token_count": 293,
+  "unique_word_count": 153,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 17,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 13,
+   "tata_kelola": 1,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 1
+  }
  }
 ]

@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-28-berbagi-sukacita-natal-istana-hadirkan-berkat-natal",
+ "video_id": "OosMGAYJTwA",
+ "date": "2026-12-28",
+ "date_precise": true,
+ "title": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat, 28 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=OosMGAYJTwA",
+ "duration_s": 99,
+ "duration_hms": "1:39",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 13,
+ "token_count": 185,
+ "unique_word_count": 109,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "OosMGAYJTwA",
+   "url": "https://www.youtube.com/watch?v=OosMGAYJTwA",
+   "title": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat, 28 Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 1,
+  "ekonomi": 1,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 2,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 2
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 4.0,
+   "d": 22.0,
+   "text": "Sungguh luar biasa. Excited banget tahun ini. Benar-benar luar biasa e dari pemerintahan atau dari kepresidenan boleh mengadakan acara pesta rakyat ee dalam rangka e hari Natal tahun 2026 ini. Sungguh luar biasa. Saya sebagai ee anak-anak Tuhan boleh senang hati, boleh sukacita di dalam Natal tahun ini."
+  },
+  {
+   "t": 26.0,
+   "d": 15.0,
+   "text": "[musik] Dapat sembako, ada beras, ada terigu, ada kopi, teh, itu pokoknya untuk sembakau untuk hari-hari. Terima kasih Bapak Presiden. Kayaknya di 2026 ini seru banget ya."
+  },
+  {
+   "t": 41.0,
+   "d": 31.0,
+   "text": "Apalagi toleransinya kepada umat Kristiani bersama umat-umat yang lain itu ee bermasyarakat, berkeluarga, bersinergi, sama-sama mendukung, saling mendukung. tentang UMKM tuh diajak yang seperti ini. Senang banget gitu. Apalagi kan kita langsung dipetennya banyak porinnya dan ee ibaratnya kita sudah pesanan ya, tidak harus menjual. Itu suatu kebanggaan dan apa ya ee appreciate sekalilah buat ee penyelenggara"
+  },
+  {
+   "t": 72.0,
+   "d": 28.0,
+   "text": "2026 luar biasa karena sebelum-sebelumnya hal seperti ini tidak ada. Baru ini baru ini ada pohon natal juga ada musik juga. Kebetulan tadi ada lagu Batak juga di ee nyanyikan dari mas-masnya dan kita juga Gunt orang Batak juga, orang Kristen juga. Dan tahun ini sangat bagus. Terima kasih buat Presiden sudah menyelenggar buat Natal rakyat ini."
+  },
+  {
+   "t": 100.0,
+   "d": 3.0,
+   "text": "[musik]"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}
