@@ -1,6 +1,6 @@
 # Status pengumpulan
 
-Diperbarui: 2026-12-29T20:36:45+07:00
+Diperbarui: 2026-12-30T20:36:55+07:00
 
 ## Ringkasan
 
@@ -16,9 +16,9 @@ Diperbarui: 2026-12-29T20:36:45+07:00
 
 | Jenis | Total | Sudah | Sisa |
 |---|---:|---:|---:|
-| ambigu | 192 | 2 | 190 |
+| ambigu | 191 | 1 | 190 |
 | keterangan_pers | 1 | 0 | 1 |
-| kunjungan | 120 | 0 | 120 |
+| kunjungan | 121 | 1 | 120 |
 | pidato | 1 | 0 | 1 |
 
 ## Yang belum ditarik

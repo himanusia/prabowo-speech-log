@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T20:36:45+07:00",
- "channel_total": 4992,
- "era_total": 1008,
+ "generated_at": "2026-12-30T20:36:55+07:00",
+ "channel_total": 4994,
+ "era_total": 1010,
  "worklist_total": 314,
  "counts": {
   "ok_belum_masuk_arsip": 2,
@@ -10,11 +10,12 @@
  },
  "by_kind": {
   "ambigu": {
-   "ok_belum_masuk_arsip": 2,
+   "ok_belum_masuk_arsip": 1,
    "tanpa_track": 187,
    "panel_kosong": 3
   },
   "kunjungan": {
+   "ok_belum_masuk_arsip": 1,
    "tanpa_track": 120
   },
   "keterangan_pers": {
@@ -30,26 +31,26 @@
  "block_tail": [
   "ok",
   "ok",
-  "ok",
-  "ok",
   "no_indonesian_track",
+  "ok",
+  "ok",
   "ok",
   "ok",
   "ok"
  ],
  "rows": [
   {
-   "video_id": "OosMGAYJTwA",
-   "title": "Sharing Christmas Joy, The Palace Brings Christmas Blessings to the People, December 28, 2026",
+   "video_id": "7c8aBuMddtg",
+   "title": "Keterangan Pers Menlu Arrmanatha Nasir, 30 Desember 2026",
    "kind": "ambigu",
-   "date": "2026-00-00?",
+   "date": "2026-12-30",
    "state": "ok_belum_masuk_arsip",
    "detail": ""
   },
   {
-   "video_id": "21PWFt_8GiY",
-   "title": "Inaugurating Jayapura General Hospital, President Prabowo Emphasizes Equitable Quality Healthcare...",
-   "kind": "ambigu",
+   "video_id": "Q8ykzGrIAvY",
+   "title": "President Prabowo Inspects KNMP Ohoi Labetawi & Inaugurates the Tual People's Campus School, Dece...",
+   "kind": "kunjungan",
    "date": null,
    "state": "ok_belum_masuk_arsip",
    "detail": ""

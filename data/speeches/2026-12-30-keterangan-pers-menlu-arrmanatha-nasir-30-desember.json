@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-30-keterangan-pers-menlu-arrmanatha-nasir-30-desember",
+ "video_id": "7c8aBuMddtg",
+ "date": "2026-12-30",
+ "date_precise": true,
+ "title": "Keterangan Pers Menlu Arrmanatha Nasir, 30 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=7c8aBuMddtg",
+ "duration_s": 213,
+ "duration_hms": "3:33",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 28,
+ "token_count": 428,
+ "unique_word_count": 169,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "7c8aBuMddtg",
+   "url": "https://www.youtube.com/watch?v=7c8aBuMddtg",
+   "title": "Keterangan Pers Menlu Arrmanatha Nasir, 30 Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 0
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 0.0,
+   "d": 10.0,
+   "text": "ee memba saya menyampaikan perkembangan situasi khususnya situasi keadaan Uni kita yang ada diba."
+  },
+  {
+   "t": 10.0,
+   "d": 22.0,
+   "text": "Jadi saya laporkan bahwa kondisinya saat ini ada 41 WNI yang kondisinya ee telah berkomunikasi dikonak oleh KBRI dan mereka semua dalam keadaan baik. Ee saya juga laporkan bahwa situasi di Kuba sudah berlahan-lahan kembali ke normal."
+  },
+  {
+   "t": 32.0,
+   "d": 31.0,
+   "text": "Bapak Presiden juga menanyakan gimana situasi ee kemungkinan-kemungkinan ee ke depannya ya ee kita sampaikan kita harus terus melihat dan mewaspadai perkembangan yang ada. Ee jadi itu ya intinya yang menjadi Bapak perhatian Bapak Presiden hari ini. Terima kasih, Pak. Apakah ada perkiraan situasi akan memburuk, Pak? ee kita tadi saya bilang bahwa KBRI telah ee menetapkan siaga satu di Havanah di Kuba dan dalam posisi"
+  },
+  {
+   "t": 63.0,
+   "d": 31.0,
+   "text": "Kiaga 1 tentunya kita lihat perkembangan hari per hari ee tentunya semua senario ee sudah kita siapkan. Nah, ini juga akan tergantung bagaimana situasi penerbangan keluar masuk dari Kuba. Jadi ee intinya KBRI ee terus berkomunikasi dengan Kementerian Luar Negeri dan kami khususnya ee itu mungkin sehari itu bisa tiga, empat kali ee kita berkomunikasi."
+  },
+  {
+   "t": 94.0,
+   "d": 19.0,
+   "text": "Kadang-kadang ee Duta Besar menelepon kami jam .00 pagi, jam .00 pagi ee dan kami menelepon mereka ee juga kadang-kadang tengah malam di sana. Jadi ee komunikasi terus intensif ee kita benar-benar mengawasi perkembangan ee setiap harinya ya."
+  },
+  {
+   "t": 113.0,
+   "d": 4.0,
+   "text": "Pak, ada diminta pulang enggak, Pak? Di Oh, sudah ada rencana evakuasi disiapkan enggak Pak?"
+  },
+  {
+   "t": 117.0,
+   "d": 34.0,
+   "text": "Ya, tadi saya sampaikan bahwa ada 41 WNI ee dan kondisinya semua dalam keadaan baik. ee kita lihat ee hari per hari ee apa kemungkinan yang bisa ee termasuk apabila nanti diperlukan tentu ee kita sudah siap ee langkah-langkah apa. Jadi semua langkah, semua senario sudah ee kita persiapkan. ee sekarang kita lihat perkembangannya ee karena kan kalau kita lihat berbagai statement ee yang dikeluarkan baik dari pihak Amerika Serikat maupun pihak Kuba ee bahwa"
+  },
+  {
+   "t": 151.0,
+   "d": 8.0,
+   "text": "mereka sedang berupaya ee mencari jalan keluar ee yang baik ya. Jadi itu yang kami bisa sampaikan. Terima kasih."
+  },
+  {
+   "t": 159.0,
+   "d": 33.0,
+   "text": "Saat ini yang sudah mengatakan siap ee untuk keluar itu ee baru dua ya. Jadi ee itu juga kita masih melihat perkembangannya ee karena tadi saya sampaikan tidak mudah untuk keluar saat ini ee karena penerbangan terbatas ee keluar masuk dari Kuba. Tapi semua senario kita jalankan dan ini kembali lagi kita juga bukan hanya berkomunikasi dengan KBRI di Havana, kita juga berkoordinasi dengan KBRI di Panama City ee dan juga ee KBD"
+  },
+  {
+   "t": 192.0,
+   "d": 12.0,
+   "text": "kita yang ada di Colombia ya. ee karena ee itu juga merupakan ee jalur-jalur yang penerbangannya masih bisa tapi sampai saat ini juga ee tidak reguler."
+  },
+  {
+   "t": 204.0,
+   "d": 6.0,
+   "text": "Jadi kita menunggu ee kapan bisa masuk, kapan ee bisa keluar. Terima kasih ya."
+  },
+  {
+   "t": 210.0,
+   "d": 3.0,
+   "text": "Makasih"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ },
+ "speaker_kind": "lain"
+}

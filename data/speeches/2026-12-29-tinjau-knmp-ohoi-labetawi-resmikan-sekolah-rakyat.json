@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-29-tinjau-knmp-ohoi-labetawi-resmikan-sekolah-rakyat",
+ "video_id": "Q8ykzGrIAvY",
+ "date": "2026-12-29",
+ "date_precise": true,
+ "title": "Presiden Prabowo Tinjau KNMP Ohoi Labetawi & Resmikan Sekolah Rakyat Kampus Tual, 29 Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=Q8ykzGrIAvY",
+ "duration_s": 178,
+ "duration_hms": "2:58",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 24,
+ "token_count": 232,
+ "unique_word_count": 130,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "Q8ykzGrIAvY",
+   "url": "https://www.youtube.com/watch?v=Q8ykzGrIAvY",
+   "title": "Presiden Prabowo Tinjau KNMP Ohoi Labetawi & Resmikan Sekolah Rakyat Kampus Tual, 29 Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 3,
+  "ekonomi": 1,
+  "pendidikan": 5,
+  "kesehatan_dan_gizi": 5,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 9
+ },
+ "policy_signals": {
+  "Sekolah Rakyat": {
+   "count": 1
+  }
+ },
+ "transcript": [
+  {
+   "t": 2.0,
+   "d": 30.0,
+   "text": "[bersorak] [musik] Hari ini saya gembira hadir di Tual ini untuk meresmikan Kampung Nelayan Tual."
+  },
+  {
+   "t": 32.0,
+   "d": 7.0,
+   "text": "Terima kasih. Jadi para nelayan, para nelayan adalah kaum produsen."
+  },
+  {
+   "t": 39.0,
+   "d": 17.0,
+   "text": "Kalian kalian adalah pahlawan-pahlawan yang tidak dikenal karena kalian menghasilkan protein untuk bangsa dan rakyat Indonesia."
+  },
+  {
+   "t": 56.0,
+   "d": 10.0,
+   "text": "E senang sekali karena produk hasil e olahan saya industri rumah tangga bisa dicicipi oleh Bapak dan Bapak sangat suka. Beliau bilang enak. Jadi sangat bahagia saya."
+  },
+  {
+   "t": 66.0,
+   "d": 8.0,
+   "text": "Iya saya mau nyambut [musik] Pak Presiden Probowo. Saya mau pegang Pak Presiden punya tangan. Bisa izinkan saya untuk pegang Pak Presiden punya tangan?"
+  },
+  {
+   "t": 74.0,
+   "d": 35.0,
+   "text": "Kalau sempat kalau mau ini ketemu langsung mau pengin foto lama-lama dengan kayak yang bagus dikit Pak [musik] [musik] [bersorak] [berteriak] dengan mengucap bismillahirrahmanirrahim Pada siang hari ini, Selasa, 29 Desember 2026."
+  },
+  {
+   "t": 109.0,
+   "d": 15.0,
+   "text": "Dengan rahmat Tuhan yang Maha Besar, saya Prabowo Subianto, Presiden Republik Indonesia. Dengan ini saya resmikan Sekolah Rakyat Kampus Tual."
+  },
+  {
+   "t": 124.0,
+   "d": 8.0,
+   "text": "Kalau kalian mau belajar dengan baik, insyaallah kalian akan mencapai cita-citamu. Jangan pernah menyerah."
+  },
+  {
+   "t": 132.0,
+   "d": 8.0,
+   "text": "Cintai orang tuamu. Orang tuamu bekerja keras untuk kamu. Hormati guru."
+  },
+  {
+   "t": 140.0,
+   "d": 3.0,
+   "text": "Rukun dengan semua kawan."
+  },
+  {
+   "t": 143.0,
+   "d": 9.0,
+   "text": "Dan saya titip harus cinta tanah air."
+  },
+  {
+   "t": 152.0,
+   "d": 25.0,
+   "text": "Terima kasih Bapak Presiden. Karena Bapak kami tidak takut untuk meraih cita-cita, berani bermimpi. Harapan saya semoga adanya sekolah ini kami anak-anak Indonesia menjadi anak yang anak yang hebat dan sukses. Terima kasih Bapak Presiden Republik Indonesia karena dari sekolah ini kami bisa bermimpi lebih jauh dan bisa meraih cita-cita kami."
+  },
+  {
+   "t": 177.0,
+   "d": 3.0,
+   "text": "Terima kasih Bapak Prabowo Subianto."
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "kunjungan"
+ }
+}

@@ -10981,5 +10981,31 @@
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 1
   }
+ },
+ {
+  "id": "2026-12-29-tinjau-knmp-ohoi-labetawi-resmikan-sekolah-rakyat",
+  "date": "2026-12-29",
+  "title": "Presiden Prabowo Tinjau KNMP Ohoi Labetawi & Resmikan Sekolah Rakyat Kampus Tual, 29 Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "Q8ykzGrIAvY",
+  "youtube_url": "https://www.youtube.com/watch?v=Q8ykzGrIAvY",
+  "duration_s": 178,
+  "duration_hms": "2:58",
+  "token_count": 232,
+  "unique_word_count": 130,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 13,
+  "topics": {
+   "pangan": 3,
+   "ekonomi": 1,
+   "pendidikan": 5,
+   "kesehatan_dan_gizi": 5,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 9
+  }
  }
 ]

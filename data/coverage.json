@@ -161,8 +161,8 @@
   },
   {
    "month": "2026-12",
-   "events": 13,
-   "tokens": 2214,
+   "events": 14,
+   "tokens": 2446,
    "covered": true
   }
  ],
@@ -172,30 +172,30 @@
    "year": "2024",
    "events": 72,
    "tokens": 61546,
-   "event_share": 16.5
+   "event_share": 16.4
   },
   {
    "year": "2025",
    "events": 196,
    "tokens": 151548,
-   "event_share": 44.9
+   "event_share": 44.7
   },
   {
    "year": "2026",
-   "events": 169,
-   "tokens": 221001,
-   "event_share": 38.7
+   "events": 170,
+   "tokens": 221233,
+   "event_share": 38.8
   }
  ],
  "source_tiers": {
   "resmi_setkab": 38,
   "full_media": 36,
-  "official": 290,
+  "official": 291,
   "media": 73
  },
  "fetch_methods": {
   "setkab_rest_api": 38,
-  "transcript_panel": 347,
+  "transcript_panel": 348,
   "auto_caption_en_orig": 12,
   "tidak_ada_caption": 5,
   "caption_api": 30,
