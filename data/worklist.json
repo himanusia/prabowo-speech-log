@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T20:36:24+07:00",
+ "generated_at": "2026-12-31T20:36:14+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 1010,
  "channel_total": 4994,
  "era_total": 1010,
- "already_in_archive": 807,
+ "already_in_archive": 809,
  "counts": {
   "ambigu": 625,
   "kunjungan": 207,
@@ -13,8 +13,8 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "ambigu": 191,
-  "kunjungan": 121,
+  "ambigu": 190,
+  "kunjungan": 120,
   "bukan_prabowo": 95,
   "keterangan_pers": 1,
   "pidato": 1
@@ -22,12 +22,12 @@
  "items": [
   {
    "video_id": "7c8aBuMddtg",
-   "title": "Keterangan Pers Menlu Arrmanatha Nasir, 30 Desember 2026",
+   "title": "Press Statement by Foreign Minister Arrmanatha Nasir, December 30, 2026",
    "position": 0,
-   "date": "2026-12-30",
-   "date_precise": true,
+   "date": "2026-00-00?",
+   "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "Q8ykzGrIAvY",
@@ -36,7 +36,7 @@
    "date": null,
    "date_precise": false,
    "kind": "kunjungan",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "OosMGAYJTwA",
@@ -9112,24 +9112,6 @@
   }
  ],
  "todo": [
-  {
-   "video_id": "7c8aBuMddtg",
-   "title": "Keterangan Pers Menlu Arrmanatha Nasir, 30 Desember 2026",
-   "position": 0,
-   "date": "2026-12-30",
-   "date_precise": true,
-   "kind": "ambigu",
-   "status": "pending"
-  },
-  {
-   "video_id": "Q8ykzGrIAvY",
-   "title": "President Prabowo Inspects KNMP Ohoi Labetawi & Inaugurates the Tual People's Campus School, Dece...",
-   "position": 1,
-   "date": null,
-   "date_precise": false,
-   "kind": "kunjungan",
-   "status": "pending"
-  },
   {
    "video_id": "Yc6blGflpd4",
    "title": "Christmas Joy at the Merdeka Palace Complex, Weaving Togetherness in Diversity, December 25, 2026",
