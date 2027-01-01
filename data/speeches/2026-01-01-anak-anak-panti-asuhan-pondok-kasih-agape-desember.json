@@ -1,0 +1,95 @@
+{
+ "id": "2026-01-01-anak-anak-panti-asuhan-pondok-kasih-agape-desember",
+ "video_id": "4Ty7oXCSosc",
+ "date": "2026-01-01",
+ "date_precise": false,
+ "title": "Anak-anak Panti Asuhan Pondok Kasih Agape, Desember 2026",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=4Ty7oXCSosc",
+ "duration_s": 152,
+ "duration_hms": "2:32",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 21,
+ "token_count": 206,
+ "unique_word_count": 125,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "4Ty7oXCSosc",
+   "url": "https://www.youtube.com/watch?v=4Ty7oXCSosc",
+   "title": "Anak-anak Panti Asuhan Pondok Kasih Agape, Desember 2026",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 1,
+  "kesehatan_dan_gizi": 7,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 0,
+  "nasional_dan_identitas": 5
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 0.0,
+   "d": 31.0,
+   "text": "Baik, [musik] anak-anak tentunya ketika kami mengatakan kami akan kita diundang nih di Istana Negara. Nah, anak-anak kan pasti tentunya ah di sana negara itu bukannya tempat Pak Presiden. Baru saya bilang, \"Iya betul, tempatnya Pak Presiden.\" Baru mereka semua sangat bersukacita, sangat senang tentunya."
+  },
+  {
+   "t": 31.0,
+   "d": 19.0,
+   "text": "Karena untuk bisa bertemu dengan Bapak Presiden itu kan merupakan suatu kehormatan yang luar biasa bagi kami masyarakat Indonesia karena tidak semua orang bisa memiliki kesempatan tersebut."
+  },
+  {
+   "t": 50.0,
+   "d": 16.0,
+   "text": "Masa depan saya sih berharap supaya bisa berkunjung di sini dan bisa menjadi salah satu bagian di dalam istana presiden ini."
+  },
+  {
+   "t": 66.0,
+   "d": 9.0,
+   "text": "[musik] Saya senang karena bisa ke Istana Negara bareng teman-teman dari panti asuhan."
+  },
+  {
+   "t": 75.0,
+   "d": 8.0,
+   "text": "Tadi di podium saya bilang kalau biasanya saya lihat satu istana doang di Indonesia itu yang ngadapnya ke Monas."
+  },
+  {
+   "t": 83.0,
+   "d": 39.0,
+   "text": "[musik] Saya berharap ee anak-anakku belajar yang baik, belajar yang keras ya ee harus rajin ya. Begitu banyak kita butuh anak-anak muda yang pintar-pintar. yang rajin-rajin, yang disiplin saya titip selalu harus sayang dan hormati guru ya, hormati pengasuh dan harus rukun dengan semua teman-teman. Jadi, jaga hubungan baik sama teman-temanmu ya."
+  },
+  {
+   "t": 122.0,
+   "d": 5.0,
+   "text": "Yang lebih tua jaga adik-adiknya."
+  },
+  {
+   "t": 127.0,
+   "d": 14.0,
+   "text": "Saya kira itu pesan saya ya. Sekali lagi marilah kita menghadap masa depan dengan gembira ya, dengan berani."
+  },
+  {
+   "t": 141.0,
+   "d": 5.0,
+   "text": "Selamat tahun baru 2027."
+  },
+  {
+   "t": 146.0,
+   "d": 6.0,
+   "text": "[bersorak] [tepuk tangan]"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2027-01-01-sambut-tahun-baru-2027-serah-terima-kawal",
+ "video_id": "NmDWHOsXzJo",
+ "date": "2027-01-01",
+ "date_precise": false,
+ "title": "Sambut Tahun Baru 2027, Serah Terima Kawal Istana Hadirkan Semangat Kebersamaan dan Kebinekaan",
+ "channel": "Sekretariat Presiden",
+ "youtube_url": "https://www.youtube.com/watch?v=NmDWHOsXzJo",
+ "duration_s": 153,
+ "duration_hms": "2:33",
+ "source_tier": "official",
+ "fetch_method": "transcript_panel",
+ "snippet_count": 20,
+ "token_count": 199,
+ "unique_word_count": 127,
+ "canonical_overridden": false,
+ "canonical_note": "Diimpor oleh import_panels.py dari panel transkrip.",
+ "duplicate_count": 0,
+ "uploads": [
+  {
+   "video_id": "NmDWHOsXzJo",
+   "url": "https://www.youtube.com/watch?v=NmDWHOsXzJo",
+   "title": "Sambut Tahun Baru 2027, Serah Terima Kawal Istana Hadirkan Semangat Kebersamaan dan Kebinekaan",
+   "channel": "Sekretariat Presiden",
+   "canonical": true
+  }
+ ],
+ "topics": {
+  "pangan": 0,
+  "ekonomi": 0,
+  "pendidikan": 0,
+  "kesehatan_dan_gizi": 0,
+  "tata_kelola": 0,
+  "pertahanan_dan_keamanan": 1,
+  "nasional_dan_identitas": 2
+ },
+ "policy_signals": {},
+ "transcript": [
+  {
+   "t": 22.0,
+   "d": 34.0,
+   "text": "[musik] kegiatan serah terima kawal istana ini secara rutin kami laksanakan setiap hari Minggu pagi pukul 0800 [musik] WIB. Kegiatan ini tidak hanya menjadi sarana edukasi bagi masyarakat untuk mengenal lebih dekat tugas dan pengabdian prajurit Paspampres, tetapi juga menjadi ruang kebersamaan untuk mempererat hubungan antara Pas Pampres dan masyarakat. Khusus pada malam ini [musik] ada sesuatu yang berbeda dan istimewa. Pas Pampres turut"
+  },
+  {
+   "t": 56.0,
+   "d": 13.0,
+   "text": "memeriahkan momentum pergantian tahun di Istana Merdeka yang telah dihias begitu indah sesuai arahan Bapak Presiden Prabowo Subianto."
+  },
+  {
+   "t": 69.0,
+   "d": 6.0,
+   "text": "Lapor serah terima Kawalistana. Siap. Lanjutkan. Lanjutkan."
+  },
+  {
+   "t": 75.0,
+   "d": 14.0,
+   "text": "[musik] Baru pertama kali nonton nih. Wah, bagus sekali. Mudah-mudahan setiap tahun ada begini. Iya. Baru pertama kali baru senang."
+  },
+  {
+   "t": 89.0,
+   "d": 13.0,
+   "text": "Senang begitu. Ah, untuk menyaksikan meriahnya untuk menyambut ee tahun baru."
+  },
+  {
+   "t": 102.0,
+   "d": 18.0,
+   "text": "[musik] Kami ingin menghadirkan suasana yang penuh kehangatan dan kegembiraan sekaligus memberikan pengalaman [musik] yang berkesan bagi masyarakat dalam menikmati malam pergantian tahun di jantung ibu kota."
+  },
+  {
+   "t": 120.0,
+   "d": 7.0,
+   "text": "Mari kita jadikan malam yang istimewa ini sebagai momentum untuk merajut kebersamaan dan memperkuat persatuan."
+  },
+  {
+   "t": 127.0,
+   "d": 18.0,
+   "text": "Kita sambut tahun baru 2027 dengan penuh rasa syukur, semangat baru, dan optimisme untuk Indonesia yang semakin maju. Selamat tahun baru 2027 [musik] untuk seluruh masyarakat Indonesia."
+  },
+  {
+   "t": 145.0,
+   "d": 11.0,
+   "text": "Terima, jaga kawal di sana telah dilaksanakan. Laporan selesai. Bubarkan."
+  },
+  {
+   "t": 156.0,
+   "d": 19.0,
+   "text": "[musik] [musik] [musik]"
+  }
+ ],
+ "provenance": {
+  "source": "youtube transcript panel via scripts/collect_panel.py",
+  "imported_by": "scripts/import_panels.py",
+  "worklist_kind": "ambigu"
+ }
+}

@@ -1,12 +1,12 @@
 {
- "built_at": "2026-12-31T20:36:55+07:00",
+ "built_at": "2027-01-01T20:37:34+07:00",
  "engine_commit": "7ad3851ac0ad370eae920907b7e36195417a9995",
  "engine_repo": "https://github.com/himanusia/youtube-speech-corpus",
- "event_count": 438,
- "upload_count": 509,
- "token_count": 434327,
+ "event_count": 440,
+ "upload_count": 511,
+ "token_count": 434732,
  "date_first": "2024-10-20",
- "date_last": "2026-12-29",
- "generated_captions": 378,
- "era_videos": 1010
+ "date_last": "2027-01-01",
+ "generated_captions": 380,
+ "era_videos": 1012
 }

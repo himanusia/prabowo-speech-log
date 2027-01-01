@@ -6649,6 +6649,32 @@
   }
  },
  {
+  "id": "2026-01-01-anak-anak-panti-asuhan-pondok-kasih-agape-desember",
+  "date": "2026-01-01",
+  "title": "Anak-anak Panti Asuhan Pondok Kasih Agape, Desember 2026",
+  "channel": "Sekretariat Presiden",
+  "video_id": "4Ty7oXCSosc",
+  "youtube_url": "https://www.youtube.com/watch?v=4Ty7oXCSosc",
+  "duration_s": 152,
+  "duration_hms": "2:32",
+  "token_count": 206,
+  "unique_word_count": 125,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 10,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 1,
+   "kesehatan_dan_gizi": 7,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 0,
+   "nasional_dan_identitas": 5
+  }
+ },
+ {
   "id": "2025-01-01-di-perayaan-natal-nasional-bersyukur-5-tahun",
   "date": "2026-01-05",
   "title": "[Full] Pidato Prabowo di Perayaan Natal Nasional, Bersyukur 5 Tahun Berada Dalam Pemerintahan Jokowi",
@@ -11006,6 +11032,32 @@
    "tata_kelola": 0,
    "pertahanan_dan_keamanan": 0,
    "nasional_dan_identitas": 9
+  }
+ },
+ {
+  "id": "2027-01-01-sambut-tahun-baru-2027-serah-terima-kawal",
+  "date": "2027-01-01",
+  "title": "Sambut Tahun Baru 2027, Serah Terima Kawal Istana Hadirkan Semangat Kebersamaan dan Kebinekaan",
+  "channel": "Sekretariat Presiden",
+  "video_id": "NmDWHOsXzJo",
+  "youtube_url": "https://www.youtube.com/watch?v=NmDWHOsXzJo",
+  "duration_s": 153,
+  "duration_hms": "2:33",
+  "token_count": 199,
+  "unique_word_count": 127,
+  "source_tier": "official",
+  "fetch_method": "transcript_panel",
+  "upload_count": 1,
+  "duplicate_count": 0,
+  "para_count": 10,
+  "topics": {
+   "pangan": 0,
+   "ekonomi": 0,
+   "pendidikan": 0,
+   "kesehatan_dan_gizi": 0,
+   "tata_kelola": 0,
+   "pertahanan_dan_keamanan": 1,
+   "nasional_dan_identitas": 2
   }
  }
 ]
