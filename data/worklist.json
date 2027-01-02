@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T20:35:53+07:00",
+ "generated_at": "2027-01-02T20:35:38+07:00",
  "channel_url": "https://www.youtube.com/@SekretariatPresiden/videos",
  "era_boundary_position": 1012,
  "channel_total": 4996,
  "era_total": 1012,
- "already_in_archive": 809,
+ "already_in_archive": 811,
  "counts": {
   "ambigu": 627,
   "kunjungan": 207,
@@ -13,7 +13,7 @@
   "keterangan_pers": 50
  },
  "pending_counts": {
-  "ambigu": 192,
+  "ambigu": 190,
   "kunjungan": 120,
   "bukan_prabowo": 95,
   "keterangan_pers": 1,
@@ -27,7 +27,7 @@
    "date": "2027-00-00?",
    "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "4Ty7oXCSosc",
@@ -36,7 +36,7 @@
    "date": "2026-00-00?",
    "date_precise": false,
    "kind": "ambigu",
-   "status": "pending"
+   "status": "have"
   },
   {
    "video_id": "7c8aBuMddtg",
@@ -9130,24 +9130,6 @@
   }
  ],
  "todo": [
-  {
-   "video_id": "NmDWHOsXzJo",
-   "title": "Welcoming New Year 2027, Palace Guard Changing Ceremony Brings a Spirit of Togetherness and Diver...",
-   "position": 0,
-   "date": "2027-00-00?",
-   "date_precise": false,
-   "kind": "ambigu",
-   "status": "pending"
-  },
-  {
-   "video_id": "4Ty7oXCSosc",
-   "title": "Children from the Pondok Kasih Agape Orphanage, December 2026",
-   "position": 1,
-   "date": "2026-00-00?",
-   "date_precise": false,
-   "kind": "ambigu",
-   "status": "pending"
-  },
   {
    "video_id": "Yc6blGflpd4",
    "title": "Christmas Joy at the Merdeka Palace Complex, Weaving Togetherness in Diversity, December 25, 2026",
